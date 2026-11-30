@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 98,
+    "late": 107,
     "on_time": 54,
     "premature": 0
   },
@@ -1528,9 +1528,99 @@
       "minutes_late_vs_target": 2.5687,
       "scheduled_lock_utc": "2026-11-26T20:30:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T17:38:59.373299+00:00",
+      "classification": "late",
+      "game_id": "2026_12_ATL_MIN",
+      "minutes_before_kickoff": 21.0104,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 38.9896,
+      "scheduled_lock_utc": "2026-11-29T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T17:38:59.373299+00:00",
+      "classification": "late",
+      "game_id": "2026_12_BAL_HOU",
+      "minutes_before_kickoff": 21.0104,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 38.9896,
+      "scheduled_lock_utc": "2026-11-29T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T17:38:59.373299+00:00",
+      "classification": "late",
+      "game_id": "2026_12_NO_CIN",
+      "minutes_before_kickoff": 21.0104,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 38.9896,
+      "scheduled_lock_utc": "2026-11-29T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T17:38:59.373299+00:00",
+      "classification": "late",
+      "game_id": "2026_12_NYG_IND",
+      "minutes_before_kickoff": 21.0104,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 38.9896,
+      "scheduled_lock_utc": "2026-11-29T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T17:38:59.373299+00:00",
+      "classification": "late",
+      "game_id": "2026_12_NYJ_MIA",
+      "minutes_before_kickoff": 21.0104,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 38.9896,
+      "scheduled_lock_utc": "2026-11-29T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T17:38:59.373299+00:00",
+      "classification": "late",
+      "game_id": "2026_12_TEN_JAX",
+      "minutes_before_kickoff": 21.0104,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 38.9896,
+      "scheduled_lock_utc": "2026-11-29T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T20:50:46.008932+00:00",
+      "classification": "late",
+      "game_id": "2026_12_NE_LAC",
+      "minutes_before_kickoff": 14.2332,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 45.7668,
+      "scheduled_lock_utc": "2026-11-29T20:05:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T20:50:46.008932+00:00",
+      "classification": "late",
+      "game_id": "2026_12_SEA_SF",
+      "minutes_before_kickoff": 34.2332,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 25.7668,
+      "scheduled_lock_utc": "2026-11-29T20:25:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-29T20:50:46.008932+00:00",
+      "classification": "late",
+      "game_id": "2026_12_WAS_ARI",
+      "minutes_before_kickoff": 34.2332,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 25.7668,
+      "scheduled_lock_utc": "2026-11-29T20:25:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 152,
+  "locked_count": 161,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
