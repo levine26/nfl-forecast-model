@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 107,
+    "late": 108,
     "on_time": 54,
     "premature": 0
   },
@@ -1618,9 +1618,19 @@
       "minutes_late_vs_target": 25.7668,
       "scheduled_lock_utc": "2026-11-29T20:25:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-11-30T00:55:35.899378+00:00",
+      "classification": "late",
+      "game_id": "2026_12_LV_CLE",
+      "minutes_before_kickoff": 24.4017,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 35.5983,
+      "scheduled_lock_utc": "2026-11-30T00:20:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 161,
+  "locked_count": 162,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
