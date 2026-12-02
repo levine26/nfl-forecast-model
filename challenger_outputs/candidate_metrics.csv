@@ -1,22 +1,22 @@
 candidate,games,winner_pct,brier,log_loss,feature_set,method,eligible_shadow,pure_weight,market_weight,objective,calibration
 Market only benchmark,1087,0.6761729530818767,0.2101992905677052,0.6076472081285538,market,market,False,,,,
-Nested PURE,1087,0.6458141674333027,0.22388576100760196,0.6390126795109279,production_compatible,pure,True,,,,
-Nested 75% PURE / 25% MARKET,1087,0.6550137994480221,0.21861292396548973,0.6274254188670347,production_compatible,fixed,True,0.75,0.25,,
-Hybrid adaptive Brier,1087,0.6770929162833487,0.21176968874554133,0.6117677405421674,production_compatible,linear,True,,,brier,none
-Logit hybrid adaptive Brier,1087,0.6770929162833487,0.21161811591759414,0.6112616021511121,production_compatible,logit,True,,,brier,none
-Logit hybrid adaptive accuracy,1087,0.6642134314627415,0.21368037976276089,0.6161487194866297,production_compatible,logit,True,,,accuracy,none
-Opponent-adjusted Nested PURE,1087,0.6375344986200552,0.2246930769089946,0.640640111641335,opponent_adjusted,pure,True,,,,
-Opponent-adjusted 75% PURE / 25% MARKET,1087,0.6550137994480221,0.21902293403653705,0.628232966422636,opponent_adjusted,fixed,True,0.75,0.25,,
-Opponent-adjusted Hybrid adaptive Brier,1087,0.6743330266789328,0.21177604086589236,0.6118071517949499,opponent_adjusted,linear,True,,,brier,none
-Opponent-adjusted Logit hybrid adaptive Brier,1087,0.6761729530818767,0.2115999291737512,0.611243153853183,opponent_adjusted,logit,True,,,brier,none
-Opponent-adjusted Logit hybrid adaptive accuracy,1087,0.6651333946642134,0.21328528647826772,0.6151683849170342,opponent_adjusted,logit,True,,,accuracy,none
-QB-aware Nested PURE,1087,0.6384544618215271,0.22270791900522796,0.636318652936807,qb_aware,pure,True,,,,
-QB-aware 75% PURE / 25% MARKET,1087,0.6614535418583257,0.21798587635542982,0.6259679998223227,qb_aware,fixed,True,0.75,0.25,,
-QB-aware Hybrid adaptive Brier,1087,0.6761729530818767,0.21173156213666844,0.6116333163379745,qb_aware,linear,True,,,brier,none
-QB-aware Logit hybrid adaptive Brier,1087,0.6761729530818767,0.21159130561996367,0.6111663961194307,qb_aware,logit,True,,,brier,none
-QB-aware Logit hybrid adaptive accuracy,1087,0.6586936522539099,0.21576593868697458,0.6208930871870655,qb_aware,logit,True,,,accuracy,none
-Opponent-adjusted + QB-aware Nested PURE,1087,0.6550137994480221,0.2234348188499069,0.637870704173657,opponent_adjusted_qb,pure,True,,,,
-Opponent-adjusted + QB-aware 75% PURE / 25% MARKET,1087,0.6697332106715731,0.21839460918528075,0.6268698979121768,opponent_adjusted_qb,fixed,True,0.75,0.25,,
-Opponent-adjusted + QB-aware Hybrid adaptive Brier,1087,0.6752529898804048,0.2117768450441799,0.6117891346973935,opponent_adjusted_qb,linear,True,,,brier,none
-Opponent-adjusted + QB-aware Logit hybrid adaptive Brier,1087,0.6743330266789328,0.21161195425297233,0.6112581431763859,opponent_adjusted_qb,logit,True,,,brier,none
-Opponent-adjusted + QB-aware Logit hybrid adaptive accuracy,1087,0.6660533578656854,0.21801848263853346,0.6256456802824538,opponent_adjusted_qb,logit,True,,,accuracy,none
+Nested PURE,1087,0.6476540938362465,0.22306581251668384,0.6372672472517571,production_compatible,pure,True,,,,
+Nested 75% PURE / 25% MARKET,1087,0.6540938362465502,0.2179998475912815,0.6261050380105526,production_compatible,fixed,True,0.75,0.25,,
+Hybrid adaptive Brier,1087,0.6780128794848206,0.2115665866167922,0.6113188163998715,production_compatible,linear,True,,,brier,none
+Logit hybrid adaptive Brier,1087,0.6789328426862925,0.21142140323288885,0.6108349801901395,production_compatible,logit,True,,,brier,none
+Logit hybrid adaptive accuracy,1087,0.6706531738730451,0.21443553239368673,0.6177032151456657,production_compatible,logit,True,,,accuracy,none
+Opponent-adjusted Nested PURE,1087,0.6347746090156394,0.22338769012852838,0.6378605374829933,opponent_adjusted,pure,True,,,,
+Opponent-adjusted 75% PURE / 25% MARKET,1087,0.6485740570377185,0.21805999173228874,0.6261643327574238,opponent_adjusted,fixed,True,0.75,0.25,,
+Opponent-adjusted Hybrid adaptive Brier,1087,0.6752529898804048,0.21146579195187715,0.6111135963535574,opponent_adjusted,linear,True,,,brier,none
+Opponent-adjusted Logit hybrid adaptive Brier,1087,0.6761729530818767,0.2113020282520506,0.610588866278995,opponent_adjusted,logit,True,,,brier,none
+Opponent-adjusted Logit hybrid adaptive accuracy,1087,0.6669733210671573,0.21310707930393116,0.6148250491138567,opponent_adjusted,logit,True,,,accuracy,none
+QB-aware Nested PURE,1087,0.6458141674333027,0.2222659316209759,0.6353639036893189,qb_aware,pure,True,,,,
+QB-aware 75% PURE / 25% MARKET,1087,0.6660533578656854,0.21764384756506475,0.6252130603283019,qb_aware,fixed,True,0.75,0.25,,
+QB-aware Hybrid adaptive Brier,1087,0.6743330266789328,0.2116105270384294,0.6113665515438432,qb_aware,linear,True,,,brier,none
+QB-aware Logit hybrid adaptive Brier,1087,0.6743330266789328,0.21147166803634418,0.610903946743401,qb_aware,logit,True,,,brier,none
+QB-aware Logit hybrid adaptive accuracy,1087,0.672493100275989,0.21384572679627148,0.6165313616966855,qb_aware,logit,True,,,accuracy,none
+Opponent-adjusted + QB-aware Nested PURE,1087,0.6522539098436062,0.22238915593049993,0.635604682466872,opponent_adjusted_qb,pure,True,,,,
+Opponent-adjusted + QB-aware 75% PURE / 25% MARKET,1087,0.6651333946642134,0.21758224709066445,0.6250668334837185,opponent_adjusted_qb,fixed,True,0.75,0.25,,
+Opponent-adjusted + QB-aware Hybrid adaptive Brier,1087,0.6752529898804048,0.2114873144092671,0.6111299170633686,opponent_adjusted_qb,linear,True,,,brier,none
+Opponent-adjusted + QB-aware Logit hybrid adaptive Brier,1087,0.6752529898804048,0.21133464217005044,0.6106339867560285,opponent_adjusted_qb,logit,True,,,brier,none
+Opponent-adjusted + QB-aware Logit hybrid adaptive accuracy,1087,0.6660533578656854,0.21607225639729735,0.6213652141421552,opponent_adjusted_qb,logit,True,,,accuracy,none
