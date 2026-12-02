@@ -1,37 +1,37 @@
 {
   "archive_audit": {
     "archive_id": "NFL-INJURY-SNAPSHOT-2026-V1",
-    "captured_observations": 391,
+    "captured_observations": 392,
     "completed_2026_outcomes_used": 0,
     "failed_observations": 0,
     "failures": [],
     "integrity_ok": true,
-    "observations": 391,
+    "observations": 392,
     "production_authorized": false,
-    "unique_raw_objects": 391,
-    "unique_snapshot_objects": 108
+    "unique_raw_objects": 392,
+    "unique_snapshot_objects": 109
   },
   "observation": {
     "archive_id": "NFL-INJURY-SNAPSHOT-2026-V1",
-    "canonical_snapshot_sha256": "11e407bd4f416fcd120d1d4d9cfd9e876d3b960ea90128238513b909f0dee6f8",
-    "captured_at_utc": "2026-12-01T05:46:15.615453Z",
+    "canonical_snapshot_sha256": "cddd0e052245885e7d0c149f43f2a3be5c8ab4e6b913ce91840acbbe8ecd110d",
+    "captured_at_utc": "2026-12-02T02:12:10.282636Z",
     "completed_2026_outcomes_used": 0,
     "http_status": 200,
-    "object_created": false,
-    "object_relpath": "objects/11e407bd4f416fcd120d1d4d9cfd9e876d3b960ea90128238513b909f0dee6f8.json.gz",
+    "object_created": true,
+    "object_relpath": "objects/cddd0e052245885e7d0c149f43f2a3be5c8ab4e6b913ce91840acbbe8ecd110d.json.gz",
     "parser_table_count": 32,
     "players": 353,
     "production_authorized": false,
-    "raw_body_sha256": "6848a1a2e93eb9ad68356c3231108447906c12ddb3f6d2b8db828c3700f05ed1",
+    "raw_body_sha256": "14217f15a71403a5f82ca2eac62222053c039dccff0a8369e2ad287f3ce347b0",
     "raw_object_created": true,
-    "raw_object_relpath": "raw/6848a1a2e93eb9ad68356c3231108447906c12ddb3f6d2b8db828c3700f05ed1.html.gz",
+    "raw_object_relpath": "raw/14217f15a71403a5f82ca2eac62222053c039dccff0a8369e2ad287f3ce347b0.html.gz",
     "research_only": true,
     "schema_version": 1,
     "season": 2026,
     "source_name": "NFL.com official injury report",
-    "source_url": "https://www.nfl.com/injuries/league/2026/reg12",
+    "source_url": "https://www.nfl.com/injuries/league/2026/reg13",
     "status": "captured",
     "teams_with_reported_players": 32,
-    "week": 12
+    "week": 13
   }
 }
