@@ -7,72 +7,72 @@
       "pick_delta_pp": -1.658164208783408
     },
     {
-      "game_id": "2026_05_BUF_LA",
+      "game_id": "2026_13_KC_LA",
       "largest_driver": "Market movement",
-      "pick": "LA",
-      "pick_delta_pp": 0.9960877503218168
+      "pick": "KC",
+      "pick_delta_pp": -1.2992892669698275
     },
     {
-      "game_id": "2026_06_WAS_SF",
+      "game_id": "2026_13_CIN_CLE",
       "largest_driver": "Market movement",
-      "pick": "SF",
-      "pick_delta_pp": -0.7037037747535946
+      "pick": "CIN",
+      "pick_delta_pp": 1.1623771820910704
     }
   ],
-  "generated_utc": "2026-12-02T12:31:33.393543+00:00",
+  "generated_utc": "2026-12-03T16:35:32.654810+00:00",
   "market_disagreements": [
-    {
-      "confidence": "Coin Flip",
-      "game_id": "2026_13_KC_LA",
-      "matchup": "KC @ LA",
-      "pick": "KC",
-      "pick_prob": 0.589146844629944,
-      "projected_score": "LA 26.0 \u2013 KC 20.6",
-      "pure_market_gap_pp": 15.00368471422568
-    },
     {
       "confidence": "High",
       "game_id": "2026_13_BUF_NE",
       "matchup": "BUF @ NE",
       "pick": "BUF",
-      "pick_prob": 0.830858744531539,
+      "pick_prob": 0.8313866907609548,
       "projected_score": "NE 20.6 \u2013 BUF 25.5",
-      "pure_market_gap_pp": 14.851672089075747
+      "pure_market_gap_pp": 14.902494536293839
     },
     {
       "confidence": "High",
-      "game_id": "2026_13_MIA_DEN",
-      "matchup": "MIA @ DEN",
-      "pick": "DEN",
-      "pick_prob": 0.9358719240361822,
-      "projected_score": "DEN 28.9 \u2013 MIA 17.8",
-      "pure_market_gap_pp": 14.099708262017451
+      "game_id": "2026_13_PHI_ARI",
+      "matchup": "PHI @ ARI",
+      "pick": "PHI",
+      "pick_prob": 0.7008282395029942,
+      "projected_score": "ARI 20.2 \u2013 PHI 22.4",
+      "pure_market_gap_pp": 12.609219686936424
+    },
+    {
+      "confidence": "High",
+      "game_id": "2026_13_CAR_MIN",
+      "matchup": "CAR @ MIN",
+      "pick": "MIN",
+      "pick_prob": 0.7396746585389293,
+      "projected_score": "MIN 24.2 \u2013 CAR 20.8",
+      "pure_market_gap_pp": 12.379621818865038
     }
   ],
   "most_uncertain": [
     {
       "confidence": "Coin Flip",
-      "game_id": "2026_13_HOU_PIT",
-      "matchup": "HOU @ PIT",
-      "pick": "HOU",
-      "pick_prob": 0.581172433474294,
-      "projected_score": "PIT 23.9 \u2013 HOU 22.0"
-    },
-    {
-      "confidence": "Coin Flip",
       "game_id": "2026_13_KC_LA",
       "matchup": "KC @ LA",
       "pick": "KC",
-      "pick_prob": 0.589146844629944,
+      "pick_prob": 0.554486887678032,
       "projected_score": "LA 26.0 \u2013 KC 20.6"
     },
     {
-      "confidence": "Solid",
+      "confidence": "Lean",
       "game_id": "2026_13_JAX_CHI",
       "matchup": "JAX @ CHI",
       "pick": "CHI",
-      "pick_prob": 0.6220628703254284,
+      "pick_prob": 0.5794219124413917,
       "projected_score": "CHI 24.9 \u2013 JAX 23.5"
+    },
+    {
+      "confidence": "Coin Flip",
+      "game_id": "2026_13_HOU_PIT",
+      "matchup": "HOU @ PIT",
+      "pick": "HOU",
+      "pick_prob": 0.5802614377126412,
+      "projected_score": "PIT 23.9 \u2013 HOU 22.0"
     }
   ],
   "strongest": [
@@ -81,7 +81,7 @@
       "game_id": "2026_13_MIA_DEN",
       "matchup": "MIA @ DEN",
       "pick": "DEN",
-      "pick_prob": 0.9358719240361822,
+      "pick_prob": 0.9062277608579784,
       "projected_score": "DEN 28.9 \u2013 MIA 17.8"
     },
     {
@@ -89,16 +89,16 @@
       "game_id": "2026_13_BUF_NE",
       "matchup": "BUF @ NE",
       "pick": "BUF",
-      "pick_prob": 0.830858744531539,
+      "pick_prob": 0.8313866907609548,
       "projected_score": "NE 20.6 \u2013 BUF 25.5"
     },
     {
       "confidence": "High",
-      "game_id": "2026_13_LAC_TB",
-      "matchup": "LAC @ TB",
-      "pick": "TB",
-      "pick_prob": 0.7584818926455633,
-      "projected_score": "TB 26.3 \u2013 LAC 19.8"
+      "game_id": "2026_13_CIN_CLE",
+      "matchup": "CIN @ CLE",
+      "pick": "CIN",
+      "pick_prob": 0.7681638846848341,
+      "projected_score": "CLE 19.7 \u2013 CIN 24.9"
     }
   ],
   "week": 13
