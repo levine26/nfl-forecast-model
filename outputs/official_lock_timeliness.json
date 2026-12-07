@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 108,
+    "late": 113,
     "on_time": 54,
     "premature": 0
   },
@@ -1628,9 +1628,59 @@
       "minutes_late_vs_target": 35.5983,
       "scheduled_lock_utc": "2026-11-30T00:20:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-06T20:54:07.849243+00:00",
+      "classification": "late",
+      "game_id": "2026_13_PHI_ARI",
+      "minutes_before_kickoff": 10.8692,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 49.1308,
+      "scheduled_lock_utc": "2026-12-06T20:05:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-06T20:54:07.849243+00:00",
+      "classification": "late",
+      "game_id": "2026_13_MIA_DEN",
+      "minutes_before_kickoff": 10.8692,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 49.1308,
+      "scheduled_lock_utc": "2026-12-06T20:05:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-06T20:54:07.849243+00:00",
+      "classification": "late",
+      "game_id": "2026_13_CAR_MIN",
+      "minutes_before_kickoff": 30.8692,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 29.1308,
+      "scheduled_lock_utc": "2026-12-06T20:25:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-06T20:54:07.849243+00:00",
+      "classification": "late",
+      "game_id": "2026_13_BUF_NE",
+      "minutes_before_kickoff": 30.8692,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 29.1308,
+      "scheduled_lock_utc": "2026-12-06T20:25:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-07T00:49:57.601456+00:00",
+      "classification": "late",
+      "game_id": "2026_13_HOU_PIT",
+      "minutes_before_kickoff": 30.04,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 29.96,
+      "scheduled_lock_utc": "2026-12-07T00:20:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 162,
+  "locked_count": 167,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
