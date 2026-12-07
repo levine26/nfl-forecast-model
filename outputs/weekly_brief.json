@@ -1,104 +1,54 @@
 {
   "biggest_movers": [
     {
-      "game_id": "2026_13_CAR_MIN",
+      "game_id": "2026_13_DAL_SEA",
       "largest_driver": "Market movement",
-      "pick": "MIN",
-      "pick_delta_pp": -2.3612849252414247
-    },
-    {
-      "game_id": "2026_13_DET_ATL",
-      "largest_driver": "Market movement",
-      "pick": "DET",
-      "pick_delta_pp": 1.8347476460868206
+      "pick": "SEA",
+      "pick_delta_pp": -2.137667265747578
     },
     {
       "game_id": "2026_09_BUF_MIN",
       "largest_driver": "Market movement",
       "pick": "BUF",
       "pick_delta_pp": -1.658164208783408
+    },
+    {
+      "game_id": "2026_05_BUF_LA",
+      "largest_driver": "Market movement",
+      "pick": "LA",
+      "pick_delta_pp": 0.9960877503218168
     }
   ],
-  "generated_utc": "2026-12-06T18:59:38.451631+00:00",
+  "generated_utc": "2026-12-07T23:26:53.175291+00:00",
   "market_disagreements": [
     {
-      "confidence": "High",
+      "confidence": "Solid",
       "game_id": "2026_13_DAL_SEA",
       "matchup": "DAL @ SEA",
       "pick": "SEA",
-      "pick_prob": 0.744567798731026,
-      "projected_score": "SEA 23.2 \u2013 DAL 20.9",
-      "pure_market_gap_pp": 15.136251046621407
-    },
-    {
-      "confidence": "High",
-      "game_id": "2026_13_BUF_NE",
-      "matchup": "BUF @ NE",
-      "pick": "BUF",
-      "pick_prob": 0.8187417625930186,
-      "projected_score": "NE 20.8 \u2013 BUF 25.3",
-      "pure_market_gap_pp": 14.647910862149798
-    },
-    {
-      "confidence": "High",
-      "game_id": "2026_13_MIA_DEN",
-      "matchup": "MIA @ DEN",
-      "pick": "DEN",
-      "pick_prob": 0.9275520673555541,
-      "projected_score": "DEN 29.1 \u2013 MIA 17.5",
-      "pure_market_gap_pp": 13.842172847651767
+      "pick_prob": 0.6963264985458895,
+      "projected_score": "SEA 23.4 \u2013 DAL 20.9",
+      "pure_market_gap_pp": 9.791641725264444
     }
   ],
   "most_uncertain": [
     {
-      "confidence": "Coin Flip",
-      "game_id": "2026_13_HOU_PIT",
-      "matchup": "HOU @ PIT",
-      "pick": "HOU",
-      "pick_prob": 0.5696619603181758,
-      "projected_score": "PIT 23.9 \u2013 HOU 22.0"
-    },
-    {
       "confidence": "Solid",
-      "game_id": "2026_13_JAX_CHI",
-      "matchup": "JAX @ CHI",
-      "pick": "CHI",
-      "pick_prob": 0.6044676073061495,
-      "projected_score": "CHI 25.0 \u2013 JAX 23.4"
-    },
-    {
-      "confidence": "Solid",
-      "game_id": "2026_13_WAS_TEN",
-      "matchup": "WAS @ TEN",
-      "pick": "WAS",
-      "pick_prob": 0.6595558301255673,
-      "projected_score": "TEN 18.7 \u2013 WAS 23.5"
+      "game_id": "2026_13_DAL_SEA",
+      "matchup": "DAL @ SEA",
+      "pick": "SEA",
+      "pick_prob": 0.6963264985458895,
+      "projected_score": "SEA 23.4 \u2013 DAL 20.9"
     }
   ],
   "strongest": [
     {
-      "confidence": "High",
-      "game_id": "2026_13_MIA_DEN",
-      "matchup": "MIA @ DEN",
-      "pick": "DEN",
-      "pick_prob": 0.9275520673555541,
-      "projected_score": "DEN 29.1 \u2013 MIA 17.5"
-    },
-    {
-      "confidence": "High",
-      "game_id": "2026_13_BUF_NE",
-      "matchup": "BUF @ NE",
-      "pick": "BUF",
-      "pick_prob": 0.8187417625930186,
-      "projected_score": "NE 20.8 \u2013 BUF 25.3"
-    },
-    {
-      "confidence": "High",
-      "game_id": "2026_13_SF_NYG",
-      "matchup": "SF @ NYG",
-      "pick": "SF",
-      "pick_prob": 0.7731170071875519,
-      "projected_score": "NYG 20.6 \u2013 SF 26.7"
+      "confidence": "Solid",
+      "game_id": "2026_13_DAL_SEA",
+      "matchup": "DAL @ SEA",
+      "pick": "SEA",
+      "pick_prob": 0.6963264985458895,
+      "projected_score": "SEA 23.4 \u2013 DAL 20.9"
     }
   ],
   "week": 13

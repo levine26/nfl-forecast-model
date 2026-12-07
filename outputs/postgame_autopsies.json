@@ -3668,5 +3668,117 @@
       "The predicted total finished 0.7 points from the actual total."
     ],
     "winner_correct": true
+  },
+  "2026_13_BUF_NE": {
+    "actual_score": "NE 26 \u2013 BUF 24",
+    "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
+    "error_tags": [
+      "winner_miss"
+    ],
+    "game_id": "2026_13_BUF_NE",
+    "margin_abs_error": 6.468087598606035,
+    "matchup": "BUF @ NE",
+    "official_home_prob": 0.1773883624442905,
+    "official_pick": "BUF",
+    "projected_score": "NE 20.8 \u2013 BUF 25.3",
+    "total_abs_error": 3.927656111481895,
+    "what_missed": [
+      "The locked forecast missed the outright winner."
+    ],
+    "what_went_right": [
+      "The predicted margin finished 6.5 points from the actual margin.",
+      "The predicted total finished 3.9 points from the actual total."
+    ],
+    "winner_correct": false
+  },
+  "2026_13_CAR_MIN": {
+    "actual_score": "MIN 30 \u2013 CAR 17",
+    "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
+    "error_tags": [
+      "margin_miss"
+    ],
+    "game_id": "2026_13_CAR_MIN",
+    "margin_abs_error": 9.55605043304186,
+    "matchup": "CAR @ MIN",
+    "official_home_prob": 0.7162311618973322,
+    "official_pick": "MIN",
+    "projected_score": "MIN 24.4 \u2013 CAR 20.9",
+    "total_abs_error": 1.720399154063074,
+    "what_missed": [
+      "The predicted margin finished 9.6 points from the actual margin."
+    ],
+    "what_went_right": [
+      "The locked forecast got the winner direction right.",
+      "The predicted total finished 1.7 points from the actual total."
+    ],
+    "winner_correct": true
+  },
+  "2026_13_HOU_PIT": {
+    "actual_score": "PIT 13 \u2013 HOU 10",
+    "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
+    "error_tags": [
+      "winner_miss",
+      "total_miss"
+    ],
+    "game_id": "2026_13_HOU_PIT",
+    "margin_abs_error": 1.0703316792582411,
+    "matchup": "HOU @ PIT",
+    "official_home_prob": 0.4327030497730388,
+    "official_pick": "HOU",
+    "projected_score": "PIT 23.9 \u2013 HOU 22.0",
+    "total_abs_error": 22.86941295692315,
+    "what_missed": [
+      "The locked forecast missed the outright winner.",
+      "The predicted total finished 22.9 points from the actual total."
+    ],
+    "what_went_right": [
+      "The predicted margin finished 1.1 points from the actual margin."
+    ],
+    "winner_correct": false
+  },
+  "2026_13_MIA_DEN": {
+    "actual_score": "DEN 41 \u2013 MIA 10",
+    "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
+    "error_tags": [
+      "margin_miss"
+    ],
+    "game_id": "2026_13_MIA_DEN",
+    "margin_abs_error": 19.394267729740186,
+    "matchup": "MIA @ DEN",
+    "official_home_prob": 0.9243807566064758,
+    "official_pick": "DEN",
+    "projected_score": "DEN 29.1 \u2013 MIA 17.5",
+    "total_abs_error": 4.35422597738998,
+    "what_missed": [
+      "The predicted margin finished 19.4 points from the actual margin."
+    ],
+    "what_went_right": [
+      "The locked forecast got the winner direction right.",
+      "The predicted total finished 4.4 points from the actual total."
+    ],
+    "winner_correct": true
+  },
+  "2026_13_PHI_ARI": {
+    "actual_score": "ARI 39 \u2013 PHI 38",
+    "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
+    "error_tags": [
+      "winner_miss",
+      "total_miss"
+    ],
+    "game_id": "2026_13_PHI_ARI",
+    "margin_abs_error": 3.288424739568504,
+    "matchup": "PHI @ ARI",
+    "official_home_prob": 0.3118839741192529,
+    "official_pick": "PHI",
+    "projected_score": "ARI 20.3 \u2013 PHI 22.6",
+    "total_abs_error": 34.16538382610609,
+    "what_missed": [
+      "The locked forecast missed the outright winner.",
+      "The predicted total finished 34.2 points from the actual total."
+    ],
+    "what_went_right": [
+      "The predicted margin finished 3.3 points from the actual margin."
+    ],
+    "winner_correct": false
   }
 }
