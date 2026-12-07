@@ -35,14 +35,14 @@
       "winner_accuracy": 0.46153846153846156
     },
     "L4-MKT-H-V1__T-120m": {
-      "brier": 0.23293152016108845,
+      "brier": 0.23054053119494414,
       "calibration_intercept": null,
       "calibration_slope": null,
-      "games": 12,
+      "games": 14,
       "gate_sample_ready": false,
-      "log_loss": 0.6533870483049432,
-      "sharpness": 0.15516060703820544,
-      "weeks": 2,
+      "log_loss": 0.6420435151653392,
+      "sharpness": 0.17310504429251325,
+      "weeks": 3,
       "winner_accuracy": 0.5
     },
     "L4-MKT-H-V1__T-30m": {
@@ -150,24 +150,25 @@
     },
     "L4-MKT-H-V1__T-120m": {
       "benchmark": "official_T-120_F-ST",
-      "brier_delta": -0.01953716025801838,
+      "brier_delta": -0.020091333096099014,
       "brier_week_block_bootstrap": {
         "ci95_high": -0.0018481034346895311,
-        "ci95_low": -0.021145256332866458,
+        "ci95_low": -0.02341637012458282,
         "draws": 10000,
-        "mean_delta": -0.01953716025801838,
+        "mean_delta": -0.020091333096099014,
         "seed": 20260912,
-        "week_blocks": 2
+        "week_blocks": 3
       },
-      "games": 12,
+      "games": 14,
       "leave_one_week_out_brier": {
         "all_remaining_negative": true,
         "deltas": {
-          "2026-W3": -0.0018481034346895311,
-          "2026-W4": -0.021145256332866458
+          "2026-W13": -0.01953716025801838,
+          "2026-W3": -0.01622694789461839,
+          "2026-W4": -0.021494658454668972
         },
-        "max_remaining_delta": -0.0018481034346895311,
-        "weeks": 2
+        "max_remaining_delta": -0.01622694789461839,
+        "weeks": 3
       }
     },
     "L4-MKT-H-V1__T-30m": {
@@ -426,11 +427,11 @@
   "evaluation_version": "LEVLINE4-HORIZON-EVAL-V1-PIT-HARDENED",
   "excluded_invalid_probability_rows": 0,
   "excluded_tie_rows": 0,
-  "excluded_ungraded_rows": 4,
+  "excluded_ungraded_rows": 2,
   "formal_family_inference_required": false,
   "gate_status": "ACCUMULATING_PROSPECTIVE_EVIDENCE",
-  "generated_at_utc": "2026-12-06T20:52:35.474142+00:00",
-  "graded_shadow_rows": 100,
+  "generated_at_utc": "2026-12-07T08:51:42.969087+00:00",
+  "graded_shadow_rows": 102,
   "horizon_completeness_audit": {
     "all_four_share_among_games_with_any": 0.4,
     "games_with_all_four_eligible_horizons": 10,
@@ -462,7 +463,7 @@
   "minimum_games": 200,
   "minimum_gate_interpretation": "eligibility_for_formal_inference_not_automatic_selection",
   "minimum_weeks": 14,
-  "official_history_rows_available": 164,
+  "official_history_rows_available": 169,
   "paired_model_vs_same_horizon_market": {
     "T-30m": {
       "benchmark": "L4-MKT-H-V1",
