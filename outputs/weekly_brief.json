@@ -1,77 +1,77 @@
 {
   "biggest_movers": [
     {
-      "game_id": "2026_14_ATL_CLE",
-      "largest_driver": "Market movement",
-      "pick": "CLE",
-      "pick_delta_pp": -3.69462800171938
-    },
-    {
-      "game_id": "2026_14_NYG_SEA",
-      "largest_driver": "Market movement",
-      "pick": "SEA",
-      "pick_delta_pp": 2.4421041259426124
-    },
-    {
       "game_id": "2026_09_BUF_MIN",
       "largest_driver": "Market movement",
       "pick": "BUF",
       "pick_delta_pp": -1.658164208783408
+    },
+    {
+      "game_id": "2026_05_BUF_LA",
+      "largest_driver": "Market movement",
+      "pick": "LA",
+      "pick_delta_pp": 0.9960877503218168
+    },
+    {
+      "game_id": "2026_06_WAS_SF",
+      "largest_driver": "Market movement",
+      "pick": "SF",
+      "pick_delta_pp": -0.7037037747535946
     }
   ],
-  "generated_utc": "2026-12-10T05:08:30.976993+00:00",
+  "generated_utc": "2026-12-10T23:32:14.568083+00:00",
   "market_disagreements": [
     {
       "confidence": "High",
       "game_id": "2026_14_MIN_NE",
       "matchup": "MIN @ NE",
       "pick": "MIN",
-      "pick_prob": 0.7140601090179634,
+      "pick_prob": 0.7394802983946289,
       "projected_score": "NE 24.0 \u2013 MIN 23.3",
-      "pure_market_gap_pp": 19.60457360321366
+      "pure_market_gap_pp": 21.94079728880795
     },
     {
       "confidence": "High",
       "game_id": "2026_14_CHI_MIA",
       "matchup": "CHI @ MIA",
       "pick": "CHI",
-      "pick_prob": 0.9150276724095187,
+      "pick_prob": 0.9115054240706072,
       "projected_score": "MIA 17.3 \u2013 CHI 27.8",
-      "pure_market_gap_pp": 14.72779942135562
+      "pure_market_gap_pp": 14.36732185966026
     },
     {
       "confidence": "Lean",
       "game_id": "2026_14_ATL_CLE",
       "matchup": "ATL @ CLE",
       "pick": "CLE",
-      "pick_prob": 0.5747525755597617,
+      "pick_prob": 0.5626481968710992,
       "projected_score": "CLE 25.6 \u2013 ATL 19.9",
-      "pure_market_gap_pp": 10.426471267146741
+      "pure_market_gap_pp": 11.410601568558898
     }
   ],
   "most_uncertain": [
     {
       "confidence": "Coin Flip",
-      "game_id": "2026_14_IND_PHI",
-      "matchup": "IND @ PHI",
-      "pick": "PHI",
-      "pick_prob": 0.5247320816762265,
-      "projected_score": "PHI 24.2 \u2013 IND 19.9"
-    },
-    {
-      "confidence": "Lean",
       "game_id": "2026_14_TB_BAL",
       "matchup": "TB @ BAL",
       "pick": "BAL",
-      "pick_prob": 0.5518494599285823,
+      "pick_prob": 0.5486855209209177,
       "projected_score": "BAL 21.9 \u2013 TB 21.8"
+    },
+    {
+      "confidence": "Lean",
+      "game_id": "2026_14_ATL_CLE",
+      "matchup": "ATL @ CLE",
+      "pick": "CLE",
+      "pick_prob": 0.5626481968710992,
+      "projected_score": "CLE 25.6 \u2013 ATL 19.9"
     },
     {
       "confidence": "Lean",
       "game_id": "2026_14_BUF_GB",
       "matchup": "BUF @ GB",
       "pick": "BUF",
-      "pick_prob": 0.5654500756268057,
+      "pick_prob": 0.5684420140029784,
       "projected_score": "GB 21.5 \u2013 BUF 25.3"
     }
   ],
@@ -81,7 +81,7 @@
       "game_id": "2026_14_CHI_MIA",
       "matchup": "CHI @ MIA",
       "pick": "CHI",
-      "pick_prob": 0.9150276724095187,
+      "pick_prob": 0.9115054240706072,
       "projected_score": "MIA 17.3 \u2013 CHI 27.8"
     },
     {
@@ -89,7 +89,7 @@
       "game_id": "2026_14_TEN_DET",
       "matchup": "TEN @ DET",
       "pick": "DET",
-      "pick_prob": 0.8125624773533491,
+      "pick_prob": 0.816527347793863,
       "projected_score": "DET 29.4 \u2013 TEN 16.8"
     },
     {
@@ -97,7 +97,7 @@
       "game_id": "2026_14_NYG_SEA",
       "matchup": "NYG @ SEA",
       "pick": "SEA",
-      "pick_prob": 0.7556893094563445,
+      "pick_prob": 0.7686142538184527,
       "projected_score": "SEA 27.0 \u2013 NYG 19.6"
     }
   ],
