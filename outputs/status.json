@@ -1,26 +1,26 @@
 {
-  "data_state": "2026 schedule/results/Elo + PBP/EPA live",
+  "status": "degraded",
   "expected_week_games": 15,
+  "missing_week_game_ids": [],
+  "slate_completeness_verified": true,
+  "generated_utc": "2026-12-11T07:10:05.879111+00:00",
+  "games": 15,
+  "locked_official_predictions": 168,
+  "power_rating_teams": 32,
+  "next_kickoff_utc": "2026-12-13T18:00:00+00:00",
+  "model_version": "0.9.0-fst",
   "final_probability_strategy": "F-ST-01-FROZEN-2026",
   "fst_artifact_id": "F-ST-01-FROZEN-2026",
   "fst_artifact_training_data_sha256": "6a26713b636a98298bb619982bb38b2e5dbb78816e093e6f910c1cee32ab5aa0",
-  "fst_fallback_count": 0,
-  "games": 15,
-  "generated_utc": "2026-12-11T00:02:35.126347+00:00",
-  "last_immutable_lock_update_utc": "2026-12-11T00:55:14.121221+00:00",
-  "locked_official_predictions": 168,
   "market_available_games": 15,
-  "market_freshness_status_counts": {
-    "unknown": 15
-  },
   "market_missing_or_invalid_games": 0,
-  "market_provenance_missing_games": 15,
-  "market_snapshot_source": null,
-  "market_snapshot_timestamp_utc": null,
-  "missing_week_game_ids": [],
-  "model_version": "0.9.0-fst",
-  "next_kickoff_utc": "2026-12-11T01:15:00+00:00",
-  "power_rating_teams": 32,
-  "slate_completeness_verified": true,
-  "status": "degraded"
+  "market_provenance_missing_games": 1,
+  "fst_fallback_count": 0,
+  "market_snapshot_timestamp_utc": "2026-12-11T07:10:05.876881+00:00",
+  "market_snapshot_source": "nflverse_games.csv_moneyline",
+  "market_freshness_status_counts": {
+    "refreshed_this_run": 14,
+    "unknown": 1
+  },
+  "data_state": "2026 schedule/results/Elo + PBP/EPA live"
 }

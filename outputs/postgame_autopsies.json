@@ -3780,5 +3780,27 @@
       "The predicted margin finished 3.3 points from the actual margin."
     ],
     "winner_correct": false
+  },
+  "2026_14_MIN_NE": {
+    "actual_score": "NE 9 \u2013 MIN 10",
+    "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
+    "error_tags": [
+      "total_miss"
+    ],
+    "game_id": "2026_14_MIN_NE",
+    "margin_abs_error": 1.6819486422345056,
+    "matchup": "MIN @ NE",
+    "official_home_prob": 0.2637855517999016,
+    "official_pick": "MIN",
+    "projected_score": "NE 24.0 \u2013 MIN 23.3",
+    "total_abs_error": 28.257414570735584,
+    "what_missed": [
+      "The predicted total finished 28.3 points from the actual total."
+    ],
+    "what_went_right": [
+      "The locked forecast got the winner direction right.",
+      "The predicted margin finished 1.7 points from the actual margin."
+    ],
+    "winner_correct": true
   }
 }

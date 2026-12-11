@@ -1,52 +1,52 @@
 {
   "biggest_movers": [
     {
+      "game_id": "2026_14_IND_PHI",
+      "largest_driver": "Market movement",
+      "pick": "PHI",
+      "pick_delta_pp": -1.8396753861384285
+    },
+    {
       "game_id": "2026_09_BUF_MIN",
       "largest_driver": "Market movement",
       "pick": "BUF",
       "pick_delta_pp": -1.658164208783408
     },
     {
-      "game_id": "2026_05_BUF_LA",
+      "game_id": "2026_14_NYG_SEA",
       "largest_driver": "Market movement",
-      "pick": "LA",
-      "pick_delta_pp": 0.9960877503218168
-    },
-    {
-      "game_id": "2026_06_WAS_SF",
-      "largest_driver": "Market movement",
-      "pick": "SF",
-      "pick_delta_pp": -0.7037037747535946
+      "pick": "SEA",
+      "pick_delta_pp": 1.1614133733201637
     }
   ],
-  "generated_utc": "2026-12-11T00:02:36.956364+00:00",
+  "generated_utc": "2026-12-11T07:10:04.766316+00:00",
   "market_disagreements": [
-    {
-      "confidence": "High",
-      "game_id": "2026_14_MIN_NE",
-      "matchup": "MIN @ NE",
-      "pick": "MIN",
-      "pick_prob": 0.7362144482000984,
-      "projected_score": "NE 24.0 \u2013 MIN 23.3",
-      "pure_market_gap_pp": 21.63803556023023
-    },
     {
       "confidence": "High",
       "game_id": "2026_14_CHI_MIA",
       "matchup": "CHI @ MIA",
       "pick": "CHI",
       "pick_prob": 0.91259989770918,
-      "projected_score": "MIA 17.3 \u2013 CHI 27.8",
-      "pure_market_gap_pp": 14.479041278894526
+      "projected_score": "MIA 17.2 \u2013 CHI 28.0",
+      "pure_market_gap_pp": 13.853206398460118
     },
     {
       "confidence": "Lean",
       "game_id": "2026_14_ATL_CLE",
       "matchup": "ATL @ CLE",
       "pick": "CLE",
-      "pick_prob": 0.5626481968710992,
-      "projected_score": "CLE 25.6 \u2013 ATL 19.9",
-      "pure_market_gap_pp": 11.410601568558898
+      "pick_prob": 0.5687792831328696,
+      "projected_score": "CLE 25.6 \u2013 ATL 19.8",
+      "pure_market_gap_pp": 10.875032172224596
+    },
+    {
+      "confidence": "High",
+      "game_id": "2026_14_NYG_SEA",
+      "matchup": "NYG @ SEA",
+      "pick": "SEA",
+      "pick_prob": 0.7822223504197718,
+      "projected_score": "SEA 27.0 \u2013 NYG 19.7",
+      "pure_market_gap_pp": 8.803335482255491
     }
   ],
   "most_uncertain": [
@@ -55,24 +55,24 @@
       "game_id": "2026_14_TB_BAL",
       "matchup": "TB @ BAL",
       "pick": "BAL",
-      "pick_prob": 0.5495906978346244,
-      "projected_score": "BAL 21.9 \u2013 TB 21.8"
+      "pick_prob": 0.5486855209209177,
+      "projected_score": "BAL 21.8 \u2013 TB 21.7"
     },
     {
       "confidence": "Lean",
-      "game_id": "2026_14_ATL_CLE",
-      "matchup": "ATL @ CLE",
-      "pick": "CLE",
-      "pick_prob": 0.5626481968710992,
-      "projected_score": "CLE 25.6 \u2013 ATL 19.9"
+      "game_id": "2026_14_IND_PHI",
+      "matchup": "IND @ PHI",
+      "pick": "PHI",
+      "pick_prob": 0.5552147948107753,
+      "projected_score": "PHI 24.3 \u2013 IND 19.8"
     },
     {
       "confidence": "Lean",
       "game_id": "2026_14_BUF_GB",
       "matchup": "BUF @ GB",
       "pick": "BUF",
-      "pick_prob": 0.5697578648492233,
-      "projected_score": "GB 21.5 \u2013 BUF 25.3"
+      "pick_prob": 0.5684420140029784,
+      "projected_score": "GB 21.1 \u2013 BUF 25.5"
     }
   ],
   "strongest": [
@@ -82,23 +82,23 @@
       "matchup": "CHI @ MIA",
       "pick": "CHI",
       "pick_prob": 0.91259989770918,
-      "projected_score": "MIA 17.3 \u2013 CHI 27.8"
+      "projected_score": "MIA 17.2 \u2013 CHI 28.0"
     },
     {
       "confidence": "High",
       "game_id": "2026_14_TEN_DET",
       "matchup": "TEN @ DET",
       "pick": "DET",
-      "pick_prob": 0.8241829345200459,
-      "projected_score": "DET 29.4 \u2013 TEN 16.8"
+      "pick_prob": 0.8214184899888279,
+      "projected_score": "DET 29.0 \u2013 TEN 17.0"
     },
     {
       "confidence": "High",
       "game_id": "2026_14_NYG_SEA",
       "matchup": "NYG @ SEA",
       "pick": "SEA",
-      "pick_prob": 0.7706082166865702,
-      "projected_score": "SEA 27.0 \u2013 NYG 19.6"
+      "pick_prob": 0.7822223504197718,
+      "projected_score": "SEA 27.0 \u2013 NYG 19.7"
     }
   ],
   "week": 14
