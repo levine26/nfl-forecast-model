@@ -2,69 +2,69 @@
   "candidate_id": "F-ST-01-FROZEN-2026",
   "status": "accumulating_prospective_evidence",
   "primary_metric": "brier",
-  "games": 65,
-  "weeks": 11,
+  "games": 66,
+  "weeks": 12,
   "excluded_prefreeze_rows": 0,
   "metrics": {
     "fst": {
-      "games": 65,
-      "winner_pct": 0.6461538461538462,
-      "brier": 0.23249189227063807,
-      "log_loss": 0.6610103160503603
+      "games": 66,
+      "winner_pct": 0.6515151515151515,
+      "brier": 0.2300235729534826,
+      "log_loss": 0.6556349147898414
     },
     "production": {
-      "games": 65,
-      "winner_pct": 0.6461538461538462,
-      "brier": 0.23224540304633615,
-      "log_loss": 0.6604714193215697
+      "games": 66,
+      "winner_pct": 0.6515151515151515,
+      "brier": 0.2297808184143974,
+      "log_loss": 0.6551041831630022
     },
     "market": {
-      "games": 65,
-      "winner_pct": 0.6,
-      "brier": 0.23460946752761422,
-      "log_loss": 0.6647099022612691
+      "games": 66,
+      "winner_pct": 0.6060606060606061,
+      "brier": 0.23252980571639698,
+      "log_loss": 0.6603049731584292
     },
     "pure": {
-      "games": 65,
-      "winner_pct": 0.6,
-      "brier": 0.23686287676545748,
-      "log_loss": 0.6646193075423866
+      "games": 66,
+      "winner_pct": 0.5909090909090909,
+      "brier": 0.23731633306831462,
+      "log_loss": 0.6655605527388365
     }
   },
   "calibration": {
     "fst": {
-      "games": 65,
-      "calibration_intercept": -0.46932888598748895,
-      "calibration_slope": 0.8399217235718011
+      "games": 66,
+      "calibration_intercept": -0.4918155829068626,
+      "calibration_slope": 0.8712704083340307
     },
     "production": {
-      "games": 65,
-      "calibration_intercept": -0.4695361659288482,
-      "calibration_slope": 0.8436318330694486
+      "games": 66,
+      "calibration_intercept": -0.4917322708957861,
+      "calibration_slope": 0.8745976974591415
     },
     "market": {
-      "games": 65,
-      "calibration_intercept": -0.5229830684712728,
-      "calibration_slope": 0.9006103743014855
+      "games": 66,
+      "calibration_intercept": -0.5483549978457211,
+      "calibration_slope": 0.933178624064392
     },
     "pure": {
-      "games": 65,
-      "calibration_intercept": -0.4133123543729194,
-      "calibration_slope": 0.9640310836145732
+      "games": 66,
+      "calibration_intercept": -0.44190168472153735,
+      "calibration_slope": 0.9713610410858659
     }
   },
   "paired": {
-    "fst_minus_production_brier": 0.00024648922430192677,
-    "fst_minus_market_brier": -0.0021175752569761452,
+    "fst_minus_production_brier": 0.00024275453908520483,
+    "fst_minus_market_brier": -0.0025062327629143677,
     "production_week_block_bootstrap": {
       "metric": "brier",
       "candidate": "challenger_final_home_prob",
       "reference": "production_final_home_prob",
       "block": "season+week",
-      "observed_delta": 0.00024648922430192677,
-      "ci_lower": -2.2714390930864136e-07,
-      "ci_upper": 0.0005964391090032599,
-      "probability_better": 0.1053,
+      "observed_delta": 0.00024275453908520483,
+      "ci_lower": -2.1120400829702234e-07,
+      "ci_upper": 0.0005797828242722721,
+      "probability_better": 0.1059,
       "samples": 10000
     },
     "market_week_block_bootstrap": {
@@ -72,10 +72,10 @@
       "candidate": "challenger_final_home_prob",
       "reference": "market_home_prob_t120",
       "block": "season+week",
-      "observed_delta": -0.0021175752569761452,
-      "ci_lower": -0.006336607018628913,
-      "ci_upper": 0.0041694284072584424,
-      "probability_better": 0.7818,
+      "observed_delta": -0.0025062327629143677,
+      "ci_lower": -0.006728884198051594,
+      "ci_upper": 0.0035742860380871357,
+      "probability_better": 0.8253,
       "samples": 10000
     }
   },
@@ -90,13 +90,13 @@
       "games": 0
     },
     "fst_high_confidence": {
-      "games": 19,
-      "winner_pct": 0.6842105263157895,
-      "brier": 0.23126393578992596,
-      "log_loss": 0.6672387944921777
+      "games": 20,
+      "winner_pct": 0.7,
+      "brier": 0.2231798798673486,
+      "log_loss": 0.6491885464103746
     },
-    "mean_abs_probability_disagreement_vs_market": 0.016886620327465924,
-    "mean_abs_probability_disagreement_vs_production": 0.00019487718650553764
+    "mean_abs_probability_disagreement_vs_market": 0.017361473484615204,
+    "mean_abs_probability_disagreement_vs_production": 0.00019192450186151434
   },
   "promotion_gate": {
     "minimum_games": 200,
@@ -105,7 +105,7 @@
     "A_vs_production_pass": false,
     "B_market_noninferiority_margin": 0.0025,
     "B_vs_market_pass": false,
-    "C_median_weekly_delta": -3.907985046680551e-14,
+    "C_median_weekly_delta": -1.9539925233402755e-14,
     "C_leave_one_week_out_all_negative": false,
     "C_week_coherence_pass": false
   },
