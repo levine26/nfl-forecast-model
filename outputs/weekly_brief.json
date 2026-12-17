@@ -1,77 +1,77 @@
 {
   "biggest_movers": [
     {
-      "game_id": "2026_15_JAX_HOU",
-      "largest_driver": "Market movement",
-      "pick": "HOU",
-      "pick_delta_pp": -2.7821847492036533
-    },
-    {
-      "game_id": "2026_15_NO_TB",
-      "largest_driver": "Market movement",
-      "pick": "TB",
-      "pick_delta_pp": 2.3066325927896703
-    },
-    {
       "game_id": "2026_09_BUF_MIN",
       "largest_driver": "Market movement",
       "pick": "BUF",
       "pick_delta_pp": -1.658164208783408
+    },
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "largest_driver": "Market movement",
+      "pick": "JAX",
+      "pick_delta_pp": -1.5933534812021866
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "largest_driver": "Market movement",
+      "pick": "HOU",
+      "pick_delta_pp": 1.4388315971522014
     }
   ],
-  "generated_utc": "2026-12-16T22:13:57.135695+00:00",
+  "generated_utc": "2026-12-17T19:04:28.906681+00:00",
   "market_disagreements": [
     {
       "confidence": "High",
       "game_id": "2026_15_NE_KC",
       "matchup": "NE @ KC",
       "pick": "KC",
-      "pick_prob": 0.8499245344511597,
+      "pick_prob": 0.8377035587036737,
       "projected_score": "KC 25.8 \u2013 NE 22.6",
-      "pure_market_gap_pp": 23.938784514005118
+      "pure_market_gap_pp": 22.805078682849565
+    },
+    {
+      "confidence": "High",
+      "game_id": "2026_15_NYJ_ARI",
+      "matchup": "NYJ @ ARI",
+      "pick": "NYJ",
+      "pick_prob": 0.7193304008408419,
+      "projected_score": "ARI 20.7 \u2013 NYJ 22.0",
+      "pure_market_gap_pp": 17.868950115126893
     },
     {
       "confidence": "Lean",
       "game_id": "2026_15_JAX_HOU",
       "matchup": "JAX @ HOU",
       "pick": "HOU",
-      "pick_prob": 0.6002448324472316,
+      "pick_prob": 0.6086649286542605,
       "projected_score": "HOU 23.0 \u2013 JAX 25.3",
-      "pure_market_gap_pp": 16.08998250507935
-    },
-    {
-      "confidence": "Solid",
-      "game_id": "2026_15_NYJ_ARI",
-      "matchup": "NYJ @ ARI",
-      "pick": "NYJ",
-      "pick_prob": 0.6964891373566844,
-      "projected_score": "ARI 20.7 \u2013 NYJ 22.0",
-      "pure_market_gap_pp": 15.81834232282111
+      "pure_market_gap_pp": 16.804781537740492
     }
   ],
   "most_uncertain": [
     {
       "confidence": "Coin Flip",
-      "game_id": "2026_15_IND_TEN",
-      "matchup": "IND @ TEN",
-      "pick": "IND",
-      "pick_prob": 0.5143059552923877,
-      "projected_score": "TEN 21.2 \u2013 IND 23.1"
-    },
-    {
-      "confidence": "Coin Flip",
       "game_id": "2026_15_BAL_PIT",
       "matchup": "BAL @ PIT",
       "pick": "PIT",
-      "pick_prob": 0.5201567719045567,
+      "pick_prob": 0.5155603795379533,
       "projected_score": "PIT 25.6 \u2013 BAL 19.5"
     },
     {
       "confidence": "Coin Flip",
+      "game_id": "2026_15_IND_TEN",
+      "matchup": "IND @ TEN",
+      "pick": "IND",
+      "pick_prob": 0.5222233466884284,
+      "projected_score": "TEN 21.2 \u2013 IND 23.1"
+    },
+    {
+      "confidence": "Lean",
       "game_id": "2026_15_CHI_BUF",
       "matchup": "CHI @ BUF",
       "pick": "BUF",
-      "pick_prob": 0.5442091056917379,
+      "pick_prob": 0.5685529339942977,
       "projected_score": "BUF 26.0 \u2013 CHI 22.2"
     }
   ],
@@ -81,24 +81,24 @@
       "game_id": "2026_15_MIA_GB",
       "matchup": "MIA @ GB",
       "pick": "GB",
-      "pick_prob": 0.8684058170942466,
+      "pick_prob": 0.8682492203705295,
       "projected_score": "GB 28.9 \u2013 MIA 16.7"
-    },
-    {
-      "confidence": "High",
-      "game_id": "2026_15_SF_LAC",
-      "matchup": "SF @ LAC",
-      "pick": "SF",
-      "pick_prob": 0.8578145078613466,
-      "projected_score": "LAC 18.0 \u2013 SF 26.3"
     },
     {
       "confidence": "High",
       "game_id": "2026_15_SEA_PHI",
       "matchup": "SEA @ PHI",
       "pick": "SEA",
-      "pick_prob": 0.8513122851892092,
+      "pick_prob": 0.8540506174862602,
       "projected_score": "PHI 17.5 \u2013 SEA 27.9"
+    },
+    {
+      "confidence": "High",
+      "game_id": "2026_15_SF_LAC",
+      "matchup": "SF @ LAC",
+      "pick": "SF",
+      "pick_prob": 0.8494699293223826,
+      "projected_score": "LAC 18.0 \u2013 SF 26.3"
     }
   ],
   "week": 15
