@@ -1,12 +1,6 @@
 {
   "biggest_movers": [
     {
-      "game_id": "2026_15_JAX_HOU",
-      "largest_driver": "Market movement",
-      "pick": "HOU",
-      "pick_delta_pp": 1.6733358200456627
-    },
-    {
       "game_id": "2026_09_BUF_MIN",
       "largest_driver": "Market movement",
       "pick": "BUF",
@@ -17,36 +11,42 @@
       "largest_driver": "Market movement",
       "pick": "JAX",
       "pick_delta_pp": -1.5933534812021866
+    },
+    {
+      "game_id": "2026_05_BUF_LA",
+      "largest_driver": "Market movement",
+      "pick": "LA",
+      "pick_delta_pp": 0.9960877503218168
     }
   ],
-  "generated_utc": "2026-12-17T22:38:57.877245+00:00",
+  "generated_utc": "2026-12-17T23:07:09.373504+00:00",
   "market_disagreements": [
     {
       "confidence": "High",
       "game_id": "2026_15_NE_KC",
       "matchup": "NE @ KC",
       "pick": "KC",
-      "pick_prob": 0.8452710978860439,
+      "pick_prob": 0.8453083301337586,
       "projected_score": "KC 25.8 \u2013 NE 22.6",
-      "pure_market_gap_pp": 23.505263788121532
+      "pure_market_gap_pp": 23.508723230365767
     },
     {
       "confidence": "Lean",
       "game_id": "2026_15_JAX_HOU",
       "matchup": "JAX @ HOU",
       "pick": "HOU",
-      "pick_prob": 0.6228013763517479,
+      "pick_prob": 0.6263253700339805,
       "projected_score": "HOU 23.0 \u2013 JAX 25.3",
-      "pure_market_gap_pp": 18.008598054702386
+      "pure_market_gap_pp": 18.30948554279158
     },
     {
       "confidence": "High",
       "game_id": "2026_15_NYJ_ARI",
       "matchup": "NYJ @ ARI",
       "pick": "NYJ",
-      "pick_prob": 0.7145666940877582,
+      "pick_prob": 0.7156954019399371,
       "projected_score": "ARI 20.7 \u2013 NYJ 22.0",
-      "pure_market_gap_pp": 17.438747951978133
+      "pure_market_gap_pp": 17.540553956846534
     }
   ],
   "most_uncertain": [
@@ -89,7 +89,7 @@
       "game_id": "2026_15_SEA_PHI",
       "matchup": "SEA @ PHI",
       "pick": "SEA",
-      "pick_prob": 0.8540506174860287,
+      "pick_prob": 0.8543094670847218,
       "projected_score": "PHI 17.5 \u2013 SEA 27.9"
     },
     {
@@ -97,7 +97,7 @@
       "game_id": "2026_15_NE_KC",
       "matchup": "NE @ KC",
       "pick": "KC",
-      "pick_prob": 0.8452710978860439,
+      "pick_prob": 0.8453083301337586,
       "projected_score": "KC 25.8 \u2013 NE 22.6"
     }
   ],
