@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 114,
+    "late": 115,
     "on_time": 54,
     "premature": 0
   },
@@ -1688,9 +1688,19 @@
       "minutes_late_vs_target": 40.2354,
       "scheduled_lock_utc": "2026-12-11T00:15:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-18T01:02:15.556451+00:00",
+      "classification": "late",
+      "game_id": "2026_15_SF_LAC",
+      "minutes_before_kickoff": 12.7407,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 47.2593,
+      "scheduled_lock_utc": "2026-12-18T00:15:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 168,
+  "locked_count": 169,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
