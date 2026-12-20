@@ -1,12 +1,6 @@
 {
   "biggest_movers": [
     {
-      "game_id": "2026_15_CIN_CAR",
-      "largest_driver": "Market movement",
-      "pick": "CIN",
-      "pick_delta_pp": 2.9024290046470114
-    },
-    {
       "game_id": "2026_09_BUF_MIN",
       "largest_driver": "Market movement",
       "pick": "BUF",
@@ -17,36 +11,42 @@
       "largest_driver": "Market movement",
       "pick": "JAX",
       "pick_delta_pp": -1.5933534812021866
+    },
+    {
+      "game_id": "2026_05_BUF_LA",
+      "largest_driver": "Market movement",
+      "pick": "LA",
+      "pick_delta_pp": 0.9960877503218168
     }
   ],
-  "generated_utc": "2026-12-20T18:21:07.637066+00:00",
+  "generated_utc": "2026-12-20T18:38:20.149600+00:00",
   "market_disagreements": [
     {
       "confidence": "Lean",
       "game_id": "2026_15_JAX_HOU",
       "matchup": "JAX @ HOU",
       "pick": "HOU",
-      "pick_prob": 0.6701627745827212,
+      "pick_prob": 0.6701627745829345,
       "projected_score": "HOU 23.0 \u2013 JAX 25.2",
-      "pure_market_gap_pp": 22.87326719398116
+      "pure_market_gap_pp": 22.873267193796675
     },
     {
       "confidence": "High",
       "game_id": "2026_15_NE_KC",
       "matchup": "NE @ KC",
       "pick": "KC",
-      "pick_prob": 0.8420764847817978,
+      "pick_prob": 0.8420764847817451,
       "projected_score": "KC 25.7 \u2013 NE 22.5",
-      "pure_market_gap_pp": 22.14860329877385
+      "pure_market_gap_pp": 22.14860329892707
     },
     {
       "confidence": "Solid",
       "game_id": "2026_15_NYJ_ARI",
       "matchup": "NYJ @ ARI",
       "pick": "NYJ",
-      "pick_prob": 0.6977468871675974,
+      "pick_prob": 0.6986374373072792,
       "projected_score": "ARI 21.1 \u2013 NYJ 21.8",
-      "pure_market_gap_pp": 13.520290032869276
+      "pure_market_gap_pp": 13.599746767955029
     }
   ],
   "most_uncertain": [
@@ -55,7 +55,7 @@
       "game_id": "2026_15_BAL_PIT",
       "matchup": "BAL @ PIT",
       "pick": "PIT",
-      "pick_prob": 0.5277909443808301,
+      "pick_prob": 0.5277909443799784,
       "projected_score": "PIT 25.7 \u2013 BAL 19.9"
     },
     {
@@ -63,7 +63,7 @@
       "game_id": "2026_15_IND_TEN",
       "matchup": "IND @ TEN",
       "pick": "TEN",
-      "pick_prob": 0.5407151743913869,
+      "pick_prob": 0.5407151743904626,
       "projected_score": "TEN 21.4 \u2013 IND 22.9"
     },
     {
@@ -71,7 +71,7 @@
       "game_id": "2026_15_CLE_NYG",
       "matchup": "CLE @ NYG",
       "pick": "NYG",
-      "pick_prob": 0.5590621704045768,
+      "pick_prob": 0.5590621704047958,
       "projected_score": "NYG 21.9 \u2013 CLE 23.0"
     }
   ],
@@ -81,7 +81,7 @@
       "game_id": "2026_15_MIA_GB",
       "matchup": "MIA @ GB",
       "pick": "GB",
-      "pick_prob": 0.8824872971483252,
+      "pick_prob": 0.882487297148193,
       "projected_score": "GB 28.9 \u2013 MIA 16.8"
     },
     {
@@ -89,7 +89,7 @@
       "game_id": "2026_15_NE_KC",
       "matchup": "NE @ KC",
       "pick": "KC",
-      "pick_prob": 0.8420764847817978,
+      "pick_prob": 0.8420764847817451,
       "projected_score": "KC 25.7 \u2013 NE 22.5"
     },
     {
@@ -97,7 +97,7 @@
       "game_id": "2026_15_DEN_LV",
       "matchup": "DEN @ LV",
       "pick": "DEN",
-      "pick_prob": 0.7293917508882592,
+      "pick_prob": 0.729391750888202,
       "projected_score": "LV 19.3 \u2013 DEN 26.2"
     }
   ],
