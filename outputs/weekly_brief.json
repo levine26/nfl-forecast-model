@@ -1,6 +1,12 @@
 {
   "biggest_movers": [
     {
+      "game_id": "2026_15_CIN_CAR",
+      "largest_driver": "Market movement",
+      "pick": "CIN",
+      "pick_delta_pp": 2.9024290046470114
+    },
+    {
       "game_id": "2026_09_BUF_MIN",
       "largest_driver": "Market movement",
       "pick": "BUF",
@@ -11,42 +17,36 @@
       "largest_driver": "Market movement",
       "pick": "JAX",
       "pick_delta_pp": -1.5933534812021866
-    },
-    {
-      "game_id": "2026_05_BUF_LA",
-      "largest_driver": "Market movement",
-      "pick": "LA",
-      "pick_delta_pp": 0.9960877503218168
     }
   ],
-  "generated_utc": "2026-12-19T23:33:00.303326+00:00",
+  "generated_utc": "2026-12-20T18:21:07.637066+00:00",
   "market_disagreements": [
-    {
-      "confidence": "High",
-      "game_id": "2026_15_NE_KC",
-      "matchup": "NE @ KC",
-      "pick": "KC",
-      "pick_prob": 0.8446221464559927,
-      "projected_score": "KC 25.5 \u2013 NE 22.6",
-      "pure_market_gap_pp": 23.47143543408009
-    },
     {
       "confidence": "Lean",
       "game_id": "2026_15_JAX_HOU",
       "matchup": "JAX @ HOU",
       "pick": "HOU",
-      "pick_prob": 0.6792213872414364,
-      "projected_score": "HOU 23.1 \u2013 JAX 25.2",
-      "pure_market_gap_pp": 22.13297800217145
+      "pick_prob": 0.6701627745827212,
+      "projected_score": "HOU 23.0 \u2013 JAX 25.2",
+      "pure_market_gap_pp": 22.87326719398116
     },
     {
       "confidence": "High",
+      "game_id": "2026_15_NE_KC",
+      "matchup": "NE @ KC",
+      "pick": "KC",
+      "pick_prob": 0.8420764847817978,
+      "projected_score": "KC 25.7 \u2013 NE 22.5",
+      "pure_market_gap_pp": 22.14860329877385
+    },
+    {
+      "confidence": "Solid",
       "game_id": "2026_15_NYJ_ARI",
       "matchup": "NYJ @ ARI",
       "pick": "NYJ",
-      "pick_prob": 0.7054477765370643,
-      "projected_score": "ARI 20.9 \u2013 NYJ 22.3",
-      "pure_market_gap_pp": 14.191760588947528
+      "pick_prob": 0.6977468871675974,
+      "projected_score": "ARI 21.1 \u2013 NYJ 21.8",
+      "pure_market_gap_pp": 13.520290032869276
     }
   ],
   "most_uncertain": [
@@ -55,24 +55,24 @@
       "game_id": "2026_15_BAL_PIT",
       "matchup": "BAL @ PIT",
       "pick": "PIT",
-      "pick_prob": 0.5255640423425298,
-      "projected_score": "PIT 25.5 \u2013 BAL 19.8"
+      "pick_prob": 0.5277909443808301,
+      "projected_score": "PIT 25.7 \u2013 BAL 19.9"
     },
     {
       "confidence": "Coin Flip",
       "game_id": "2026_15_IND_TEN",
       "matchup": "IND @ TEN",
-      "pick": "IND",
-      "pick_prob": 0.5313410683634432,
-      "projected_score": "TEN 20.7 \u2013 IND 23.2"
+      "pick": "TEN",
+      "pick_prob": 0.5407151743913869,
+      "projected_score": "TEN 21.4 \u2013 IND 22.9"
     },
     {
-      "confidence": "Lean",
+      "confidence": "Coin Flip",
       "game_id": "2026_15_CLE_NYG",
       "matchup": "CLE @ NYG",
       "pick": "NYG",
-      "pick_prob": 0.5731736770800995,
-      "projected_score": "NYG 22.0 \u2013 CLE 22.9"
+      "pick_prob": 0.5590621704045768,
+      "projected_score": "NYG 21.9 \u2013 CLE 23.0"
     }
   ],
   "strongest": [
@@ -81,24 +81,24 @@
       "game_id": "2026_15_MIA_GB",
       "matchup": "MIA @ GB",
       "pick": "GB",
-      "pick_prob": 0.8704803071488664,
-      "projected_score": "GB 28.7 \u2013 MIA 16.8"
-    },
-    {
-      "confidence": "High",
-      "game_id": "2026_15_SEA_PHI",
-      "matchup": "SEA @ PHI",
-      "pick": "SEA",
-      "pick_prob": 0.8674119640641811,
-      "projected_score": "PHI 17.0 \u2013 SEA 27.8"
+      "pick_prob": 0.8824872971483252,
+      "projected_score": "GB 28.9 \u2013 MIA 16.8"
     },
     {
       "confidence": "High",
       "game_id": "2026_15_NE_KC",
       "matchup": "NE @ KC",
       "pick": "KC",
-      "pick_prob": 0.8446221464559927,
-      "projected_score": "KC 25.5 \u2013 NE 22.6"
+      "pick_prob": 0.8420764847817978,
+      "projected_score": "KC 25.7 \u2013 NE 22.5"
+    },
+    {
+      "confidence": "High",
+      "game_id": "2026_15_DEN_LV",
+      "matchup": "DEN @ LV",
+      "pick": "DEN",
+      "pick_prob": 0.7293917508882592,
+      "projected_score": "LV 19.3 \u2013 DEN 26.2"
     }
   ],
   "week": 15
