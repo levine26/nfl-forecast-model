@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 117,
+    "late": 119,
     "on_time": 62,
     "premature": 0
   },
@@ -1798,9 +1798,29 @@
       "minutes_late_vs_target": 8.8156,
       "scheduled_lock_utc": "2026-12-20T17:00:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-20T21:17:42.216719+00:00",
+      "classification": "late",
+      "game_id": "2026_15_DAL_LA",
+      "minutes_before_kickoff": 7.2964,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 52.7036,
+      "scheduled_lock_utc": "2026-12-20T20:25:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-20T21:17:42.216719+00:00",
+      "classification": "late",
+      "game_id": "2026_15_DEN_LV",
+      "minutes_before_kickoff": 7.2964,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 52.7036,
+      "scheduled_lock_utc": "2026-12-20T20:25:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 179,
+  "locked_count": 181,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
