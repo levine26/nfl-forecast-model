@@ -35,15 +35,15 @@
       "winner_accuracy": 0.46153846153846156
     },
     "L4-MKT-H-V1__T-120m": {
-      "brier": 0.23054053119494414,
+      "brier": 0.22477911532691247,
       "calibration_intercept": null,
       "calibration_slope": null,
-      "games": 14,
+      "games": 15,
       "gate_sample_ready": false,
-      "log_loss": 0.6420435151653392,
-      "sharpness": 0.17310504429251325,
-      "weeks": 3,
-      "winner_accuracy": 0.5
+      "log_loss": 0.6310699448965847,
+      "sharpness": 0.1695893433904259,
+      "weeks": 4,
+      "winner_accuracy": 0.5333333333333333
     },
     "L4-MKT-H-V1__T-30m": {
       "brier": 0.23906317116314657,
@@ -150,25 +150,26 @@
     },
     "L4-MKT-H-V1__T-120m": {
       "benchmark": "official_T-120_F-ST",
-      "brier_delta": -0.020091333096099014,
+      "brier_delta": -0.020348495507075657,
       "brier_week_block_bootstrap": {
-        "ci95_high": -0.0018481034346895311,
-        "ci95_low": -0.02341637012458282,
+        "ci95_high": -0.010475410110646845,
+        "ci95_low": -0.02359383650330474,
         "draws": 10000,
-        "mean_delta": -0.020091333096099014,
+        "mean_delta": -0.020348495507075657,
         "seed": 20260912,
-        "week_blocks": 3
+        "week_blocks": 4
       },
-      "games": 14,
+      "games": 15,
       "leave_one_week_out_brier": {
         "all_remaining_negative": true,
         "deltas": {
-          "2026-W13": -0.01953716025801838,
-          "2026-W3": -0.01622694789461839,
-          "2026-W4": -0.021494658454668972
+          "2026-W13": -0.019876514796689934,
+          "2026-W15": -0.020091333096099014,
+          "2026-W3": -0.01815740323615094,
+          "2026-W4": -0.021669952083674664
         },
-        "max_remaining_delta": -0.01622694789461839,
-        "weeks": 3
+        "max_remaining_delta": -0.01815740323615094,
+        "weeks": 4
       }
     },
     "L4-MKT-H-V1__T-30m": {
@@ -427,11 +428,11 @@
   "evaluation_version": "LEVLINE4-HORIZON-EVAL-V1-PIT-HARDENED",
   "excluded_invalid_probability_rows": 0,
   "excluded_tie_rows": 0,
-  "excluded_ungraded_rows": 3,
+  "excluded_ungraded_rows": 2,
   "formal_family_inference_required": false,
   "gate_status": "ACCUMULATING_PROSPECTIVE_EVIDENCE",
-  "generated_at_utc": "2026-12-20T05:34:13.078552+00:00",
-  "graded_shadow_rows": 102,
+  "generated_at_utc": "2026-12-20T12:48:06.898605+00:00",
+  "graded_shadow_rows": 103,
   "horizon_completeness_audit": {
     "all_four_share_among_games_with_any": 0.38461538461538464,
     "games_with_all_four_eligible_horizons": 10,
