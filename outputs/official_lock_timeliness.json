@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 119,
+    "late": 120,
     "on_time": 62,
     "premature": 0
   },
@@ -1818,9 +1818,19 @@
       "minutes_late_vs_target": 52.7036,
       "scheduled_lock_utc": "2026-12-20T20:25:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-21T00:31:31.866265+00:00",
+      "classification": "late",
+      "game_id": "2026_15_DET_MIN",
+      "minutes_before_kickoff": 48.4689,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 11.5311,
+      "scheduled_lock_utc": "2026-12-21T00:20:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 181,
+  "locked_count": 182,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
