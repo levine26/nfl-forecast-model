@@ -4,7 +4,7 @@
   "counts": {
     "at_or_after_kickoff": 0,
     "late": 120,
-    "on_time": 62,
+    "on_time": 63,
     "premature": 0
   },
   "forecast_path_identity": "F-ST-01-FROZEN-2026",
@@ -1828,9 +1828,19 @@
       "minutes_late_vs_target": 11.5311,
       "scheduled_lock_utc": "2026-12-21T00:20:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-22T00:15:00.200592+00:00",
+      "classification": "on_time",
+      "game_id": "2026_15_NE_KC",
+      "minutes_before_kickoff": 59.9967,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 0.0033,
+      "scheduled_lock_utc": "2026-12-22T00:15:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 182,
+  "locked_count": 183,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
