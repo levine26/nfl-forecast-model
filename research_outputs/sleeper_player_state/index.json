@@ -15920,6 +15920,189 @@
       "retrieval_timestamp_utc": "2026-12-21T19:16:09.243395Z",
       "source_commit_sha": "01464009df74b6384ec86b182df3f3d3183ecbb4",
       "source_commit_timestamp_utc": "2026-12-21T17:38:09Z"
+    },
+    {
+      "content_sha256": "77310ecbac42bd26fca14a0c54c0adbce0f42293e17822d60fd3f8331585c2cc",
+      "field_metrics": {
+        "active": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2772,
+          "non_null_rate": 1.0
+        },
+        "age": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2745,
+          "non_null_rate": 0.9902597402597403
+        },
+        "depth_chart_order": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 1531,
+          "non_null_rate": 0.5523088023088023
+        },
+        "depth_chart_position": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2015,
+          "non_null_rate": 0.726911976911977
+        },
+        "espn_id": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 752,
+          "non_null_rate": 0.2712842712842713
+        },
+        "fantasy_data_id": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2750,
+          "non_null_rate": 0.9920634920634921
+        },
+        "first_name": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2772,
+          "non_null_rate": 1.0
+        },
+        "full_name": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2772,
+          "non_null_rate": 1.0
+        },
+        "gsis_id": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 573,
+          "non_null_rate": 0.2067099567099567
+        },
+        "injury_body_part": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 635,
+          "non_null_rate": 0.22907647907647907
+        },
+        "injury_notes": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 144,
+          "non_null_rate": 0.05194805194805195
+        },
+        "injury_start_date": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 0,
+          "non_null_rate": 0.0
+        },
+        "injury_status": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 641,
+          "non_null_rate": 0.23124098124098125
+        },
+        "last_name": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2772,
+          "non_null_rate": 1.0
+        },
+        "number": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2772,
+          "non_null_rate": 1.0
+        },
+        "position": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2766,
+          "non_null_rate": 0.9978354978354979
+        },
+        "practice_description": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 1,
+          "non_null_rate": 0.00036075036075036075
+        },
+        "practice_participation": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 1,
+          "non_null_rate": 0.00036075036075036075
+        },
+        "rotowire_id": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2623,
+          "non_null_rate": 0.9462481962481962
+        },
+        "sportradar_id": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2735,
+          "non_null_rate": 0.9866522366522367
+        },
+        "status": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2772,
+          "non_null_rate": 1.0
+        },
+        "team": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2772,
+          "non_null_rate": 1.0
+        },
+        "yahoo_id": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 772,
+          "non_null_rate": 0.2784992784992785
+        },
+        "years_exp": {
+          "key_present_count": 2772,
+          "key_present_rate": 1.0,
+          "non_null_count": 2771,
+          "non_null_rate": 0.9996392496392497
+        }
+      },
+      "fields": [
+        "active",
+        "age",
+        "depth_chart_order",
+        "depth_chart_position",
+        "espn_id",
+        "fantasy_data_id",
+        "first_name",
+        "full_name",
+        "gsis_id",
+        "injury_body_part",
+        "injury_notes",
+        "injury_start_date",
+        "injury_status",
+        "last_name",
+        "number",
+        "player_id",
+        "position",
+        "practice_description",
+        "practice_participation",
+        "rotowire_id",
+        "sportradar_id",
+        "status",
+        "team",
+        "yahoo_id",
+        "years_exp"
+      ],
+      "filename": "20261222T153604Z__e94b29eba3f8.json.gz",
+      "player_count": 2772,
+      "production_authorized": false,
+      "research_only": true,
+      "retrieval_timestamp_utc": "2026-12-22T17:01:50.257733Z",
+      "source_commit_sha": "e94b29eba3f8302980efcc634964e1e8609404c7",
+      "source_commit_timestamp_utc": "2026-12-22T15:36:04Z"
     }
   ],
   "schema_version": "levline-sleeper-player-state-index-v1"
