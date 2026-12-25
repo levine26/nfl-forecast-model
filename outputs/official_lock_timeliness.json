@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 120,
+    "late": 121,
     "on_time": 63,
     "premature": 0
   },
@@ -1838,9 +1838,19 @@
       "minutes_late_vs_target": 0.0033,
       "scheduled_lock_utc": "2026-12-22T00:15:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-25T00:54:19.708585+00:00",
+      "classification": "late",
+      "game_id": "2026_16_HOU_PHI",
+      "minutes_before_kickoff": 20.6715,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 39.3285,
+      "scheduled_lock_utc": "2026-12-25T00:15:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 183,
+  "locked_count": 184,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
