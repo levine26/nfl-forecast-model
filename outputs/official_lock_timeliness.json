@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 122,
+    "late": 123,
     "on_time": 63,
     "premature": 0
   },
@@ -1858,9 +1858,19 @@
       "minutes_late_vs_target": 36.5251,
       "scheduled_lock_utc": "2026-12-25T17:00:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-25T20:49:39.100692+00:00",
+      "classification": "late",
+      "game_id": "2026_16_BUF_DEN",
+      "minutes_before_kickoff": 40.3483,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 19.6517,
+      "scheduled_lock_utc": "2026-12-25T20:30:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 185,
+  "locked_count": 186,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
