@@ -4,7 +4,7 @@
   "counts": {
     "at_or_after_kickoff": 0,
     "late": 123,
-    "on_time": 63,
+    "on_time": 64,
     "premature": 0
   },
   "forecast_path_identity": "F-ST-01-FROZEN-2026",
@@ -1868,9 +1868,19 @@
       "minutes_late_vs_target": 19.6517,
       "scheduled_lock_utc": "2026-12-25T20:30:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-26T00:15:22.725958+00:00",
+      "classification": "on_time",
+      "game_id": "2026_16_LA_SEA",
+      "minutes_before_kickoff": 59.6212,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 0.3788,
+      "scheduled_lock_utc": "2026-12-26T00:15:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 186,
+  "locked_count": 187,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
