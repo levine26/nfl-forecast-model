@@ -4162,6 +4162,29 @@
     ],
     "winner_correct": true
   },
+  "2026_16_CIN_IND": {
+    "actual_score": "IND 23 \u2013 CIN 41",
+    "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
+    "error_tags": [
+      "margin_miss",
+      "total_miss"
+    ],
+    "game_id": "2026_16_CIN_IND",
+    "margin_abs_error": 13.355040873087688,
+    "matchup": "CIN @ IND",
+    "official_home_prob": 0.1771160350705829,
+    "official_pick": "CIN",
+    "projected_score": "IND 20.2 \u2013 CIN 24.9",
+    "total_abs_error": 18.8600766662366,
+    "what_missed": [
+      "The predicted margin finished 13.4 points from the actual margin.",
+      "The predicted total finished 18.9 points from the actual total."
+    ],
+    "what_went_right": [
+      "The locked forecast got the winner direction right."
+    ],
+    "winner_correct": true
+  },
   "2026_16_GB_CHI": {
     "actual_score": "CHI 21 \u2013 GB 19",
     "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
@@ -4227,5 +4250,28 @@
       "The predicted margin finished 1.2 points from the actual margin."
     ],
     "winner_correct": true
+  },
+  "2026_16_WAS_MIN": {
+    "actual_score": "MIN 10 \u2013 WAS 17",
+    "causal_analysis_status": "Quantitative autopsy only. Play-level causal analysis is added when current-season PBP is available and verified.",
+    "error_tags": [
+      "winner_miss",
+      "margin_miss",
+      "total_miss"
+    ],
+    "game_id": "2026_16_WAS_MIN",
+    "margin_abs_error": 12.596740942359904,
+    "matchup": "WAS @ MIN",
+    "official_home_prob": 0.7409660765592949,
+    "official_pick": "MIN",
+    "projected_score": "MIN 26.0 \u2013 WAS 20.4",
+    "total_abs_error": 19.398721331181285,
+    "what_missed": [
+      "The locked forecast missed the outright winner.",
+      "The predicted margin finished 12.6 points from the actual margin.",
+      "The predicted total finished 19.4 points from the actual total."
+    ],
+    "what_went_right": [],
+    "winner_correct": false
   }
 }
