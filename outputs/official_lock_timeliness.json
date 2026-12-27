@@ -4,7 +4,7 @@
   "counts": {
     "at_or_after_kickoff": 0,
     "late": 129,
-    "on_time": 66,
+    "on_time": 67,
     "premature": 0
   },
   "forecast_path_identity": "F-ST-01-FROZEN-2026",
@@ -1958,9 +1958,19 @@
       "minutes_late_vs_target": 19.4345,
       "scheduled_lock_utc": "2026-12-27T17:00:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-27T20:13:24.124418+00:00",
+      "classification": "on_time",
+      "game_id": "2026_16_TEN_LV",
+      "minutes_before_kickoff": 51.5979,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 8.4021,
+      "scheduled_lock_utc": "2026-12-27T20:05:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 195,
+  "locked_count": 196,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
