@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 123,
+    "late": 129,
     "on_time": 66,
     "premature": 0
   },
@@ -1898,9 +1898,69 @@
       "minutes_late_vs_target": 0.0033,
       "scheduled_lock_utc": "2026-12-27T00:00:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-27T17:19:26.068546+00:00",
+      "classification": "late",
+      "game_id": "2026_16_ARI_NO",
+      "minutes_before_kickoff": 40.5655,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 19.4345,
+      "scheduled_lock_utc": "2026-12-27T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-27T17:19:26.068546+00:00",
+      "classification": "late",
+      "game_id": "2026_16_CAR_PIT",
+      "minutes_before_kickoff": 40.5655,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 19.4345,
+      "scheduled_lock_utc": "2026-12-27T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-27T17:19:26.068546+00:00",
+      "classification": "late",
+      "game_id": "2026_16_CLE_BAL",
+      "minutes_before_kickoff": 40.5655,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 19.4345,
+      "scheduled_lock_utc": "2026-12-27T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-27T17:19:26.068546+00:00",
+      "classification": "late",
+      "game_id": "2026_16_LAC_MIA",
+      "minutes_before_kickoff": 40.5655,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 19.4345,
+      "scheduled_lock_utc": "2026-12-27T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-27T17:19:26.068546+00:00",
+      "classification": "late",
+      "game_id": "2026_16_NE_NYJ",
+      "minutes_before_kickoff": 40.5655,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 19.4345,
+      "scheduled_lock_utc": "2026-12-27T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-27T17:19:26.068546+00:00",
+      "classification": "late",
+      "game_id": "2026_16_TB_ATL",
+      "minutes_before_kickoff": 40.5655,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 19.4345,
+      "scheduled_lock_utc": "2026-12-27T17:00:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 189,
+  "locked_count": 195,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
