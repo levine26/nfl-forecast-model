@@ -13,76 +13,31 @@
       "pick_delta_pp": -1.5933534812021866
     },
     {
-      "game_id": "2026_16_TEN_LV",
+      "game_id": "2026_05_BUF_LA",
       "largest_driver": "Market movement",
-      "pick": "LV",
-      "pick_delta_pp": -1.2059212513411244
+      "pick": "LA",
+      "pick_delta_pp": 0.9960877503218168
     }
   ],
-  "generated_utc": "2026-12-27T20:13:25.359734+00:00",
+  "generated_utc": "2026-12-27T23:25:49.786238+00:00",
   "market_disagreements": [
-    {
-      "confidence": "Coin Flip",
-      "game_id": "2026_16_CLE_BAL",
-      "matchup": "CLE @ BAL",
-      "pick": "BAL",
-      "pick_prob": 0.5944341210603747,
-      "projected_score": "BAL 21.3 \u2013 CLE 23.0",
-      "pure_market_gap_pp": 16.42405215120609
-    },
-    {
-      "confidence": "High",
-      "game_id": "2026_16_ARI_NO",
-      "matchup": "ARI @ NO",
-      "pick": "NO",
-      "pick_prob": 0.7643936068400892,
-      "projected_score": "NO 24.2 \u2013 ARI 20.7",
-      "pure_market_gap_pp": 14.314366676262335
-    },
-    {
-      "confidence": "Lean",
-      "game_id": "2026_16_CAR_PIT",
-      "matchup": "CAR @ PIT",
-      "pick": "CAR",
-      "pick_prob": 0.6546443331429348,
-      "projected_score": "PIT 22.7 \u2013 CAR 21.0",
-      "pure_market_gap_pp": 13.805009193409056
-    }
-  ],
-  "most_uncertain": [
-    {
-      "confidence": "Coin Flip",
-      "game_id": "2026_16_NE_NYJ",
-      "matchup": "NE @ NYJ",
-      "pick": "NYJ",
-      "pick_prob": 0.5462802657884333,
-      "projected_score": "NYJ 21.8 \u2013 NE 24.0"
-    },
-    {
-      "confidence": "Lean",
-      "game_id": "2026_16_SF_KC",
-      "matchup": "SF @ KC",
-      "pick": "SF",
-      "pick_prob": 0.5717877347219416,
-      "projected_score": "KC 22.0 \u2013 SF 24.2"
-    },
     {
       "confidence": "Lean",
       "game_id": "2026_16_TEN_LV",
       "matchup": "TEN @ LV",
       "pick": "LV",
-      "pick_prob": 0.5726756304547632,
-      "projected_score": "LV 21.0 \u2013 TEN 21.5"
-    }
-  ],
-  "strongest": [
+      "pick_prob": 0.555301064100641,
+      "projected_score": "LV 21.0 \u2013 TEN 21.5",
+      "pure_market_gap_pp": 7.601215448251974
+    },
     {
-      "confidence": "High",
-      "game_id": "2026_16_ARI_NO",
-      "matchup": "ARI @ NO",
-      "pick": "NO",
-      "pick_prob": 0.7643936068400892,
-      "projected_score": "NO 24.2 \u2013 ARI 20.7"
+      "confidence": "Coin Flip",
+      "game_id": "2026_16_SF_KC",
+      "matchup": "SF @ KC",
+      "pick": "SF",
+      "pick_prob": 0.529031043988334,
+      "projected_score": "KC 21.8 \u2013 SF 23.9",
+      "pure_market_gap_pp": 4.043552635726916
     },
     {
       "confidence": "Solid",
@@ -90,15 +45,60 @@
       "matchup": "NYG @ DET",
       "pick": "DET",
       "pick_prob": 0.6989554466341964,
-      "projected_score": "DET 27.4 \u2013 NYG 20.5"
+      "projected_score": "DET 27.2 \u2013 NYG 20.0",
+      "pure_market_gap_pp": 1.9808526891969658
+    }
+  ],
+  "most_uncertain": [
+    {
+      "confidence": "Coin Flip",
+      "game_id": "2026_16_SF_KC",
+      "matchup": "SF @ KC",
+      "pick": "SF",
+      "pick_prob": 0.529031043988334,
+      "projected_score": "KC 21.8 \u2013 SF 23.9"
+    },
+    {
+      "confidence": "Lean",
+      "game_id": "2026_16_TEN_LV",
+      "matchup": "TEN @ LV",
+      "pick": "LV",
+      "pick_prob": 0.555301064100641,
+      "projected_score": "LV 21.0 \u2013 TEN 21.5"
     },
     {
       "confidence": "Solid",
-      "game_id": "2026_16_LAC_MIA",
-      "matchup": "LAC @ MIA",
-      "pick": "LAC",
-      "pick_prob": 0.6868843727664053,
-      "projected_score": "MIA 19.8 \u2013 LAC 24.4"
+      "game_id": "2026_16_JAX_DAL",
+      "matchup": "JAX @ DAL",
+      "pick": "JAX",
+      "pick_prob": 0.6209363642875345,
+      "projected_score": "DAL 22.6 \u2013 JAX 25.2"
+    }
+  ],
+  "strongest": [
+    {
+      "confidence": "Solid",
+      "game_id": "2026_16_NYG_DET",
+      "matchup": "NYG @ DET",
+      "pick": "DET",
+      "pick_prob": 0.6989554466341964,
+      "projected_score": "DET 27.2 \u2013 NYG 20.0"
+    },
+    {
+      "confidence": "Solid",
+      "game_id": "2026_16_JAX_DAL",
+      "matchup": "JAX @ DAL",
+      "pick": "JAX",
+      "pick_prob": 0.6209363642875345,
+      "projected_score": "DAL 22.6 \u2013 JAX 25.2"
+    },
+    {
+      "confidence": "Lean",
+      "game_id": "2026_16_TEN_LV",
+      "matchup": "TEN @ LV",
+      "pick": "LV",
+      "pick_prob": 0.555301064100641,
+      "projected_score": "LV 21.0 \u2013 TEN 21.5"
     }
   ],
   "week": 16
