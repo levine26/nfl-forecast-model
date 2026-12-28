@@ -1,9 +1,9 @@
 {
   "editorial_version": "power-v2",
-  "generated_utc": "2026-12-28T00:03:32.171789+00:00",
+  "generated_utc": "2026-12-28T23:03:13.456580+00:00",
   "teams": [
     {
-      "average_efficiency_rank": 7.25,
+      "average_efficiency_rank": 7.0,
       "elo_plus": 1741.7416066349283,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -13,7 +13,7 @@
         "defensive EPA allowed": 22,
         "offensive EPA": 1,
         "passing EPA": 4,
-        "recent win rate": 2
+        "recent win rate": 1
       },
       "team": "BUF",
       "tension": "efficiency_weaker_than_elo",
@@ -21,43 +21,43 @@
       "why_here": "Elo+ still has BUF at No. 1, while the recent efficiency profile is much shakier. The biggest warning is 22nd in defensive EPA allowed."
     },
     {
-      "average_efficiency_rank": 3.0,
-      "elo_plus": 1720.2395084130546,
+      "average_efficiency_rank": 5.0,
+      "elo_plus": 1690.3990043087174,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 2,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 8,
-        "offensive EPA": 2,
-        "passing EPA": 1,
-        "recent win rate": 1
+        "defensive EPA allowed": 7,
+        "offensive EPA": 7,
+        "passing EPA": 2,
+        "recent win rate": 4
       },
       "team": "SF",
       "tension": "aligned",
       "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 2; the clearest strength is 1st in passing EPA."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 2; the clearest strength is 2nd in passing EPA."
     },
     {
-      "average_efficiency_rank": 4.0,
+      "average_efficiency_rank": 3.75,
       "elo_plus": 1670.123197195806,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 3,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 4,
-        "offensive EPA": 5,
-        "passing EPA": 2,
+        "defensive EPA allowed": 5,
+        "offensive EPA": 4,
+        "passing EPA": 1,
         "recent win rate": 5
       },
       "team": "SEA",
       "tension": "aligned",
       "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 3; the clearest strength is 2nd in passing EPA."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 3; the clearest strength is 1st in passing EPA."
     },
     {
-      "average_efficiency_rank": 9.25,
+      "average_efficiency_rank": 9.0,
       "elo_plus": 1663.9608907849845,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -67,48 +67,48 @@
         "defensive EPA allowed": 13,
         "offensive EPA": 8,
         "passing EPA": 12,
-        "recent win rate": 4
+        "recent win rate": 3
       },
       "team": "CHI",
       "tension": "aligned",
       "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 4; the clearest strength is 4th in recent win rate."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 4; the clearest strength is 3rd in recent win rate."
     },
     {
-      "average_efficiency_rank": 7.25,
-      "elo_plus": 1645.6249293694025,
+      "average_efficiency_rank": 10.0,
+      "elo_plus": 1653.4699388988015,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
-      "movement": "\u2192",
-      "movement_text": "steady",
+      "movement": "\u25b21",
+      "movement_text": "up 1",
       "rank": 5,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 17,
-        "offensive EPA": 6,
-        "passing EPA": 3,
-        "recent win rate": 3
-      },
-      "team": "DET",
-      "tension": "aligned",
-      "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 5; the clearest strength is 3rd in passing EPA."
-    },
-    {
-      "average_efficiency_rank": 10.25,
-      "elo_plus": 1643.6283501585426,
-      "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
-      "movement": "\u2192",
-      "movement_text": "steady",
-      "rank": 6,
-      "supporting_metric_ranks": {
         "defensive EPA allowed": 1,
-        "offensive EPA": 16,
-        "passing EPA": 18,
+        "offensive EPA": 13,
+        "passing EPA": 20,
         "recent win rate": 6
       },
       "team": "JAX",
       "tension": "aligned",
       "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 6; the clearest strength is 1st in defensive EPA allowed."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 5; the clearest strength is 1st in defensive EPA allowed."
+    },
+    {
+      "average_efficiency_rank": 6.75,
+      "elo_plus": 1645.6249293694025,
+      "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
+      "movement": "\u25bc1",
+      "movement_text": "down 1",
+      "rank": 6,
+      "supporting_metric_ranks": {
+        "defensive EPA allowed": 17,
+        "offensive EPA": 5,
+        "passing EPA": 3,
+        "recent win rate": 2
+      },
+      "team": "DET",
+      "tension": "aligned",
+      "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 6; the clearest strength is 2nd in recent win rate."
     },
     {
       "average_efficiency_rank": 10.5,
@@ -129,61 +129,61 @@
       "why_here": "Elo+ and the supporting profile are broadly aligned at No. 7; the clearest strength is 7th in recent win rate."
     },
     {
-      "average_efficiency_rank": 14.25,
-      "elo_plus": 1587.0291663337562,
+      "average_efficiency_rank": 11.5,
+      "elo_plus": 1605.132944686318,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
-      "movement": "\u2192",
-      "movement_text": "steady",
+      "movement": "\u25b22",
+      "movement_text": "up 2",
       "rank": 8,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 15,
-        "offensive EPA": 12,
+        "defensive EPA allowed": 2,
+        "offensive EPA": 17,
         "passing EPA": 16,
-        "recent win rate": 14
-      },
-      "team": "LA",
-      "tension": "efficiency_weaker_than_elo",
-      "what_moves_them": "The next few games will tell us whether Elo is carrying stale strength or the efficiency dip is temporary.",
-      "why_here": "Elo+ still has LA at No. 8, while the recent efficiency profile is much shakier. The biggest warning is 16th in passing EPA."
-    },
-    {
-      "average_efficiency_rank": 16.75,
-      "elo_plus": 1585.5680510311745,
-      "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
-      "movement": "\u2192",
-      "movement_text": "steady",
-      "rank": 9,
-      "supporting_metric_ranks": {
-        "defensive EPA allowed": 6,
-        "offensive EPA": 24,
-        "passing EPA": 26,
         "recent win rate": 11
-      },
-      "team": "MIN",
-      "tension": "efficiency_weaker_than_elo",
-      "what_moves_them": "The next few games will tell us whether Elo is carrying stale strength or the efficiency dip is temporary.",
-      "why_here": "Elo+ still has MIN at No. 9, while the recent efficiency profile is much shakier. The biggest warning is 26th in passing EPA."
-    },
-    {
-      "average_efficiency_rank": 12.5,
-      "elo_plus": 1575.2924405819808,
-      "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
-      "movement": "\u2192",
-      "movement_text": "steady",
-      "rank": 10,
-      "supporting_metric_ranks": {
-        "defensive EPA allowed": 5,
-        "offensive EPA": 13,
-        "passing EPA": 13,
-        "recent win rate": 19
       },
       "team": "KC",
       "tension": "aligned",
       "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 10; the clearest strength is 5th in defensive EPA allowed."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 8; the clearest strength is 2nd in defensive EPA allowed."
     },
     {
-      "average_efficiency_rank": 11.25,
+      "average_efficiency_rank": 14.25,
+      "elo_plus": 1587.0291663337562,
+      "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
+      "movement": "\u25bc1",
+      "movement_text": "down 1",
+      "rank": 9,
+      "supporting_metric_ranks": {
+        "defensive EPA allowed": 15,
+        "offensive EPA": 12,
+        "passing EPA": 15,
+        "recent win rate": 15
+      },
+      "team": "LA",
+      "tension": "aligned",
+      "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 9; the clearest strength is 12th in offensive EPA."
+    },
+    {
+      "average_efficiency_rank": 17.0,
+      "elo_plus": 1585.5680510311745,
+      "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
+      "movement": "\u25bc1",
+      "movement_text": "down 1",
+      "rank": 10,
+      "supporting_metric_ranks": {
+        "defensive EPA allowed": 6,
+        "offensive EPA": 24,
+        "passing EPA": 26,
+        "recent win rate": 12
+      },
+      "team": "MIN",
+      "tension": "efficiency_weaker_than_elo",
+      "what_moves_them": "The next few games will tell us whether Elo is carrying stale strength or the efficiency dip is temporary.",
+      "why_here": "Elo+ still has MIN at No. 10, while the recent efficiency profile is much shakier. The biggest warning is 26th in passing EPA."
+    },
+    {
+      "average_efficiency_rank": 10.75,
       "elo_plus": 1574.03273743851,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -191,17 +191,17 @@
       "rank": 11,
       "supporting_metric_ranks": {
         "defensive EPA allowed": 26,
-        "offensive EPA": 3,
-        "passing EPA": 7,
+        "offensive EPA": 2,
+        "passing EPA": 6,
         "recent win rate": 9
       },
       "team": "CIN",
       "tension": "mixed",
       "what_moves_them": "The pressure point is defensive EPA allowed, currently 26th of 32.",
-      "why_here": "Elo+ puts CIN at No. 11, and the efficiency profile is split: 3rd in offensive EPA, but 26th in defensive EPA allowed."
+      "why_here": "Elo+ puts CIN at No. 11, and the efficiency profile is split: 2nd in offensive EPA, but 26th in defensive EPA allowed."
     },
     {
-      "average_efficiency_rank": 9.75,
+      "average_efficiency_rank": 9.25,
       "elo_plus": 1548.719160673166,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -209,17 +209,17 @@
       "rank": 12,
       "supporting_metric_ranks": {
         "defensive EPA allowed": 16,
-        "offensive EPA": 7,
-        "passing EPA": 8,
+        "offensive EPA": 6,
+        "passing EPA": 7,
         "recent win rate": 8
       },
       "team": "CAR",
       "tension": "aligned",
       "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 12; the clearest strength is 7th in offensive EPA."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 12; the clearest strength is 6th in offensive EPA."
     },
     {
-      "average_efficiency_rank": 13.0,
+      "average_efficiency_rank": 13.25,
       "elo_plus": 1545.155049295647,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -229,7 +229,7 @@
         "defensive EPA allowed": 20,
         "offensive EPA": 9,
         "passing EPA": 5,
-        "recent win rate": 18
+        "recent win rate": 19
       },
       "team": "GB",
       "tension": "aligned",
@@ -237,14 +237,14 @@
       "why_here": "Elo+ and the supporting profile are broadly aligned at No. 13; the clearest strength is 5th in passing EPA."
     },
     {
-      "average_efficiency_rank": 20.5,
+      "average_efficiency_rank": 20.75,
       "elo_plus": 1530.8217410884024,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 14,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 2,
+        "defensive EPA allowed": 3,
         "offensive EPA": 31,
         "passing EPA": 27,
         "recent win rate": 22
@@ -255,7 +255,7 @@
       "why_here": "Elo+ still has PIT at No. 14, while the recent efficiency profile is much shakier. The biggest warning is 31st in offensive EPA."
     },
     {
-      "average_efficiency_rank": 20.0,
+      "average_efficiency_rank": 20.25,
       "elo_plus": 1525.0263913257593,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -265,30 +265,30 @@
         "defensive EPA allowed": 25,
         "offensive EPA": 20,
         "passing EPA": 22,
-        "recent win rate": 13
+        "recent win rate": 14
       },
       "team": "NE",
       "tension": "aligned",
       "what_moves_them": "The pressure point is defensive EPA allowed, currently 25th of 32.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 15; the clearest strength is 13th in recent win rate."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 15; the clearest strength is 14th in recent win rate."
     },
     {
-      "average_efficiency_rank": 14.25,
+      "average_efficiency_rank": 14.5,
       "elo_plus": 1520.8984423749384,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 16,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 3,
+        "defensive EPA allowed": 4,
         "offensive EPA": 22,
-        "passing EPA": 15,
-        "recent win rate": 17
+        "passing EPA": 14,
+        "recent win rate": 18
       },
       "team": "HOU",
       "tension": "aligned",
       "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 16; the clearest strength is 3rd in defensive EPA allowed."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 16; the clearest strength is 4th in defensive EPA allowed."
     },
     {
       "average_efficiency_rank": 16.25,
@@ -299,9 +299,9 @@
       "rank": 17,
       "supporting_metric_ranks": {
         "defensive EPA allowed": 27,
-        "offensive EPA": 15,
+        "offensive EPA": 14,
         "passing EPA": 11,
-        "recent win rate": 12
+        "recent win rate": 13
       },
       "team": "NYG",
       "tension": "aligned",
@@ -309,7 +309,7 @@
       "why_here": "Elo+ and the supporting profile are broadly aligned at No. 17; the clearest strength is 11th in passing EPA."
     },
     {
-      "average_efficiency_rank": 16.5,
+      "average_efficiency_rank": 15.5,
       "elo_plus": 1473.721200167341,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -317,8 +317,8 @@
       "rank": 18,
       "supporting_metric_ranks": {
         "defensive EPA allowed": 18,
-        "offensive EPA": 18,
-        "passing EPA": 20,
+        "offensive EPA": 16,
+        "passing EPA": 18,
         "recent win rate": 10
       },
       "team": "WAS",
@@ -327,7 +327,7 @@
       "why_here": "Elo+ and the supporting profile are broadly aligned at No. 18; the clearest strength is 10th in recent win rate."
     },
     {
-      "average_efficiency_rank": 16.25,
+      "average_efficiency_rank": 16.0,
       "elo_plus": 1457.221146578167,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -335,9 +335,9 @@
       "rank": 19,
       "supporting_metric_ranks": {
         "defensive EPA allowed": 9,
-        "offensive EPA": 17,
+        "offensive EPA": 15,
         "passing EPA": 23,
-        "recent win rate": 16
+        "recent win rate": 17
       },
       "team": "TB",
       "tension": "aligned",
@@ -345,7 +345,7 @@
       "why_here": "Elo+ and the supporting profile are broadly aligned at No. 19; the clearest strength is 9th in defensive EPA allowed."
     },
     {
-      "average_efficiency_rank": 24.0,
+      "average_efficiency_rank": 23.75,
       "elo_plus": 1455.664872100969,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -355,22 +355,22 @@
         "defensive EPA allowed": 19,
         "offensive EPA": 26,
         "passing EPA": 25,
-        "recent win rate": 26
+        "recent win rate": 25
       },
       "team": "BAL",
       "tension": "aligned",
-      "what_moves_them": "The pressure point is recent win rate, currently 26th of 32.",
+      "what_moves_them": "The pressure point is offensive EPA, currently 26th of 32.",
       "why_here": "Elo+ and the supporting profile are broadly aligned at No. 20; the clearest strength is 19th in defensive EPA allowed."
     },
     {
-      "average_efficiency_rank": 17.75,
+      "average_efficiency_rank": 18.0,
       "elo_plus": 1451.117004751409,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 21,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 7,
+        "defensive EPA allowed": 8,
         "offensive EPA": 23,
         "passing EPA": 21,
         "recent win rate": 20
@@ -378,7 +378,7 @@
       "team": "CLE",
       "tension": "aligned",
       "what_moves_them": "There is no single extreme metric pulling against the ranking; new game data should drive the next move.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 21; the clearest strength is 7th in defensive EPA allowed."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 21; the clearest strength is 8th in defensive EPA allowed."
     },
     {
       "average_efficiency_rank": 11.25,
@@ -390,34 +390,34 @@
       "supporting_metric_ranks": {
         "defensive EPA allowed": 11,
         "offensive EPA": 10,
-        "passing EPA": 9,
-        "recent win rate": 15
+        "passing EPA": 8,
+        "recent win rate": 16
       },
       "team": "NYJ",
       "tension": "efficiency_stronger_than_elo",
       "what_moves_them": "If that efficiency holds against new 2026 opponents, Elo has room to catch up quickly.",
-      "why_here": "Elo+ has NYJ at No. 22, but the recent efficiency profile looks stronger than that placement. Its best supporting mark is 9th in passing EPA."
+      "why_here": "Elo+ has NYJ at No. 22, but the recent efficiency profile looks stronger than that placement. Its best supporting mark is 8th in passing EPA."
     },
     {
-      "average_efficiency_rank": 16.75,
-      "elo_plus": 1432.129317847813,
+      "average_efficiency_rank": 18.0,
+      "elo_plus": 1422.287729107554,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 23,
       "supporting_metric_ranks": {
         "defensive EPA allowed": 32,
-        "offensive EPA": 4,
-        "passing EPA": 6,
-        "recent win rate": 25
+        "offensive EPA": 3,
+        "passing EPA": 9,
+        "recent win rate": 28
       },
       "team": "DAL",
-      "tension": "efficiency_stronger_than_elo",
-      "what_moves_them": "If that efficiency holds against new 2026 opponents, Elo has room to catch up quickly.",
-      "why_here": "Elo+ has DAL at No. 23, but the recent efficiency profile looks stronger than that placement. Its best supporting mark is 4th in offensive EPA."
+      "tension": "mixed",
+      "what_moves_them": "The pressure point is defensive EPA allowed, currently 32nd of 32.",
+      "why_here": "Elo+ puts DAL at No. 23, and the efficiency profile is split: 3rd in offensive EPA, but 32nd in defensive EPA allowed."
     },
     {
-      "average_efficiency_rank": 16.0,
+      "average_efficiency_rank": 15.75,
       "elo_plus": 1398.7054090650247,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
@@ -426,7 +426,7 @@
       "supporting_metric_ranks": {
         "defensive EPA allowed": 10,
         "offensive EPA": 19,
-        "passing EPA": 14,
+        "passing EPA": 13,
         "recent win rate": 21
       },
       "team": "NO",
@@ -471,12 +471,30 @@
       "why_here": "Elo+ and the supporting profile are broadly aligned at No. 26; the clearest strength is 12th in defensive EPA allowed."
     },
     {
+      "average_efficiency_rank": 22.5,
+      "elo_plus": 1368.631167310663,
+      "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
+      "movement": "\u25b21",
+      "movement_text": "up 1",
+      "rank": 27,
+      "supporting_metric_ranks": {
+        "defensive EPA allowed": 28,
+        "offensive EPA": 21,
+        "passing EPA": 17,
+        "recent win rate": 24
+      },
+      "team": "LV",
+      "tension": "aligned",
+      "what_moves_them": "The pressure point is defensive EPA allowed, currently 28th of 32.",
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 27; the clearest strength is 17th in passing EPA."
+    },
+    {
       "average_efficiency_rank": 27.5,
       "elo_plus": 1365.13689373564,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
-      "movement": "\u2192",
-      "movement_text": "steady",
-      "rank": 27,
+      "movement": "\u25bc1",
+      "movement_text": "down 1",
+      "rank": 28,
       "supporting_metric_ranks": {
         "defensive EPA allowed": 23,
         "offensive EPA": 28,
@@ -486,25 +504,7 @@
       "team": "PHI",
       "tension": "aligned",
       "what_moves_them": "The pressure point is recent win rate, currently 30th of 32.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 27; the clearest strength is 23rd in defensive EPA allowed."
-    },
-    {
-      "average_efficiency_rank": 24.25,
-      "elo_plus": 1354.2467237305111,
-      "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
-      "movement": "\u2192",
-      "movement_text": "steady",
-      "rank": 28,
-      "supporting_metric_ranks": {
-        "defensive EPA allowed": 29,
-        "offensive EPA": 21,
-        "passing EPA": 19,
-        "recent win rate": 28
-      },
-      "team": "LV",
-      "tension": "aligned",
-      "what_moves_them": "The pressure point is defensive EPA allowed, currently 29th of 32.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 28; the clearest strength is 19th in passing EPA."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 28; the clearest strength is 23rd in defensive EPA allowed."
     },
     {
       "average_efficiency_rank": 27.0,
@@ -525,32 +525,32 @@
       "why_here": "Elo+ and the supporting profile are broadly aligned at No. 29; the clearest strength is 24th in defensive EPA allowed."
     },
     {
-      "average_efficiency_rank": 21.5,
-      "elo_plus": 1311.7950515207108,
+      "average_efficiency_rank": 23.25,
+      "elo_plus": 1297.4106079405592,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 30,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 31,
-        "offensive EPA": 14,
-        "passing EPA": 17,
-        "recent win rate": 24
+        "defensive EPA allowed": 30,
+        "offensive EPA": 18,
+        "passing EPA": 19,
+        "recent win rate": 26
       },
       "team": "TEN",
       "tension": "efficiency_stronger_than_elo",
       "what_moves_them": "If that efficiency holds against new 2026 opponents, Elo has room to catch up quickly.",
-      "why_here": "Elo+ has TEN at No. 30, but the recent efficiency profile looks stronger than that placement. Its best supporting mark is 14th in offensive EPA."
+      "why_here": "Elo+ has TEN at No. 30, but the recent efficiency profile looks stronger than that placement. Its best supporting mark is 18th in offensive EPA."
     },
     {
-      "average_efficiency_rank": 30.0,
+      "average_efficiency_rank": 30.25,
       "elo_plus": 1290.0662534116316,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 31,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 28,
+        "defensive EPA allowed": 29,
         "offensive EPA": 30,
         "passing EPA": 30,
         "recent win rate": 32
@@ -558,17 +558,17 @@
       "team": "MIA",
       "tension": "aligned",
       "what_moves_them": "The pressure point is recent win rate, currently 32nd of 32.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 31; the clearest strength is 28th in defensive EPA allowed."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 31; the clearest strength is 29th in defensive EPA allowed."
     },
     {
-      "average_efficiency_rank": 31.0,
+      "average_efficiency_rank": 31.25,
       "elo_plus": 1283.4031356080654,
       "guardrail": "Elo+ alone sets the published rank; efficiency is shown as supporting or conflicting context, never retrofitted into a hidden composite.",
       "movement": "\u2192",
       "movement_text": "steady",
       "rank": 32,
       "supporting_metric_ranks": {
-        "defensive EPA allowed": 30,
+        "defensive EPA allowed": 31,
         "offensive EPA": 32,
         "passing EPA": 31,
         "recent win rate": 31
@@ -576,7 +576,7 @@
       "team": "ARI",
       "tension": "aligned",
       "what_moves_them": "The pressure point is offensive EPA, currently 32nd of 32.",
-      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 32; the clearest strength is 30th in defensive EPA allowed."
+      "why_here": "Elo+ and the supporting profile are broadly aligned at No. 32; the clearest strength is 31st in defensive EPA allowed."
     }
   ]
 }
