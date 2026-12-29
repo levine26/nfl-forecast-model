@@ -3,7 +3,7 @@
   "allowed_timing_lateness_minutes": 10.0,
   "counts": {
     "at_or_after_kickoff": 0,
-    "late": 129,
+    "late": 130,
     "on_time": 67,
     "premature": 0
   },
@@ -1968,9 +1968,19 @@
       "minutes_late_vs_target": 8.4021,
       "scheduled_lock_utc": "2026-12-27T20:05:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2026-12-29T00:46:08.699370+00:00",
+      "classification": "late",
+      "game_id": "2026_16_NYG_DET",
+      "minutes_before_kickoff": 28.855,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 31.145,
+      "scheduled_lock_utc": "2026-12-29T00:15:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 196,
+  "locked_count": 197,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
