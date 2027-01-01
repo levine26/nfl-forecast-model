@@ -4,7 +4,7 @@
   "counts": {
     "at_or_after_kickoff": 0,
     "late": 130,
-    "on_time": 67,
+    "on_time": 68,
     "premature": 0
   },
   "forecast_path_identity": "F-ST-01-FROZEN-2026",
@@ -1978,9 +1978,19 @@
       "minutes_late_vs_target": 31.145,
       "scheduled_lock_utc": "2026-12-29T00:15:00+00:00",
       "target_minutes_before_kickoff": 60.0
+    },
+    {
+      "actual_lock_utc": "2027-01-01T00:19:53.178548+00:00",
+      "classification": "on_time",
+      "game_id": "2026_17_BAL_CIN",
+      "minutes_before_kickoff": 55.1137,
+      "minutes_late_vs_t120": null,
+      "minutes_late_vs_target": 4.8863,
+      "scheduled_lock_utc": "2027-01-01T00:15:00+00:00",
+      "target_minutes_before_kickoff": 60.0
     }
   ],
-  "locked_count": 197,
+  "locked_count": 198,
   "official_lock_target_minutes": null,
   "official_lock_targets_minutes": [
     60.0,
