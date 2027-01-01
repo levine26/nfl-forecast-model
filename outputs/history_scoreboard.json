@@ -1,19 +1,19 @@
 {
-  "brier": 0.21323139971837834,
-  "brier_vs_market": 5.768104503170446e-05,
-  "generated_utc": "2027-01-01T00:19:54.542645+00:00",
-  "graded": 197,
+  "brier": 0.21229106529717168,
+  "brier_vs_market": 7.487225900629224e-05,
+  "generated_utc": "2027-01-01T21:23:35.477071+00:00",
+  "graded": 198,
   "locked": 198,
-  "margin_mae": 9.342137966187916,
-  "market_brier": 0.21328908076341005,
+  "margin_mae": 9.29512397140137,
+  "market_brier": 0.21236593755617797,
   "notes": [
     "Only genuine immutable LOCKED official receipts are included; 2026 Weeks 1\u20135 target T\u2212120 and Week 6 onward T\u221260.",
     "The Brier difference uses paired games with both LevLine and market probabilities; positive market-minus-model means LevLine has the lower Brier score.",
     "Stored market probabilities are not necessarily timestamp-qualified against the original lock; inspect market provenance separately.",
     "No ROI is shown unless a separately defined, timestamped betting rule is being tracked."
   ],
-  "record": "134-63",
+  "record": "135-63",
   "status": "live_forward_test",
-  "total_mae": 11.49751331416391,
-  "winner_accuracy": 0.6802030456852792
+  "total_mae": 11.548625757806626,
+  "winner_accuracy": 0.6818181818181818
 }
